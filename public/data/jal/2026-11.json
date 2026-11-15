@@ -2,7 +2,7 @@
  "airline": "jal",
  "name": "Japan Airlines",
  "month": "2026-11",
- "fetchedAt": "2026-11-01T11:56:40.942Z",
+ "fetchedAt": "2026-11-15T12:50:38.681Z",
  "count": 136,
  "films": [
   {
@@ -3175,8 +3175,8 @@
     "New",
     "Romance"
    ],
-   "imdbId": null,
-   "imdbConfidence": "none",
+   "imdbId": "tt43746480",
+   "imdbConfidence": "high",
    "tmdbId": null,
    "versions": 1
   },

@@ -2,7 +2,7 @@
  "airline": "lufthansa",
  "name": "Lufthansa",
  "month": "2026-11",
- "fetchedAt": "2026-11-01T11:56:34.123Z",
+ "fetchedAt": "2026-11-15T12:50:30.916Z",
  "count": 398,
  "films": [
   {
@@ -247,14 +247,14 @@
    ],
    "rating": "12",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Portuguese",
+    "Spanish",
+    "French",
     "Russian",
-    "Spanish"
+    "English"
    ],
    "categories": [
     "Family Films",
@@ -1059,14 +1059,14 @@
    ],
    "rating": "16",
    "languages": [
-    "English",
-    "French",
     "German",
     "Japanese",
     "Korean",
     "Portuguese",
+    "Spanish",
+    "French",
     "Russian",
-    "Spanish"
+    "English"
    ],
    "categories": [
     "Action & Thriller"
@@ -1525,7 +1525,7 @@
    ],
    "imdbId": "tt38816122",
    "imdbConfidence": "medium",
-   "tmdbId": null,
+   "tmdbId": 1603145,
    "versions": 1
   },
   {
@@ -2744,7 +2744,7 @@
    "sourceId": "14263",
    "title": "Ein fast perfekter Antrag (An Almost Perfect Proposal)",
    "year": 2026,
-   "runtime": 90,
+   "runtime": 105,
    "directors": [
     "Marc Rothemund"
    ],
@@ -4497,13 +4497,13 @@
    ],
    "rating": "12",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Portuguese",
-    "Spanish"
+    "Spanish",
+    "French",
+    "English"
    ],
    "categories": [
     "Action & Thriller"
@@ -4528,13 +4528,13 @@
    ],
    "rating": "0",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Portuguese",
-    "Spanish"
+    "Spanish",
+    "French",
+    "English"
    ],
    "categories": [
     "Family Films",
@@ -4920,7 +4920,7 @@
    ],
    "imdbId": "tt43550573",
    "imdbConfidence": "high",
-   "tmdbId": null,
+   "tmdbId": 1647008,
    "versions": 1
   },
   {
@@ -5140,13 +5140,13 @@
    ],
    "rating": "6",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Portuguese",
-    "Spanish"
+    "Spanish",
+    "French",
+    "English"
    ],
    "categories": [
     "Family Films",
@@ -5699,14 +5699,14 @@
    ],
    "rating": "0",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Korean",
     "Portuguese",
-    "Spanish"
+    "Spanish",
+    "French",
+    "English"
    ],
    "categories": [
     "Family Films",
@@ -7581,14 +7581,14 @@
    ],
    "rating": "0",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Korean",
     "Portuguese",
-    "Spanish"
+    "Spanish",
+    "French",
+    "English"
    ],
    "categories": [
     "All Time Classics",
@@ -9614,13 +9614,13 @@
    ],
    "rating": "NR",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Portuguese",
-    "Spanish"
+    "Spanish",
+    "French",
+    "English"
    ],
    "categories": [
     "Comedy"
@@ -10834,14 +10834,14 @@
    ],
    "rating": "0",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Japanese",
     "Korean",
     "Portuguese",
-    "Spanish"
+    "Spanish",
+    "French",
+    "English"
    ],
    "categories": [
     "Family Films",
@@ -10925,13 +10925,13 @@
    ],
    "rating": "12",
    "languages": [
-    "English",
-    "French",
     "German",
     "Italian",
     "Portuguese",
+    "Spanish",
+    "French",
     "Russian",
-    "Spanish"
+    "English"
    ],
    "categories": [
     "Action & Thriller"
@@ -11208,8 +11208,8 @@
    ],
    "rating": "12",
    "languages": [
-    "English",
-    "French"
+    "French",
+    "English"
    ],
    "categories": [
     "Drama"

@@ -2,8 +2,8 @@
  "airline": "ba",
  "name": "British Airways",
  "month": "2026-11",
- "fetchedAt": "2026-11-01T11:56:17.414Z",
- "count": 658,
+ "fetchedAt": "2026-11-15T12:50:10.282Z",
+ "count": 663,
  "films": [
   {
    "sourceId": "e393a8ca-75e1-4f4e-8ab4-83daa4480b81",
@@ -156,38 +156,6 @@
    "versions": 1
   },
   {
-   "sourceId": "ff872021-cf20-4e84-882d-9ae345ef75c3",
-   "title": "28 Years Later: The Bone Temple",
-   "year": 2026,
-   "runtime": 110,
-   "directors": [
-    "Nia DaCosta"
-   ],
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Japanese"
-   ],
-   "categories": [
-    "Best of British",
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt32141377",
-   "imdbConfidence": "high",
-   "tmdbId": 1272837,
-   "versions": 1
-  },
-  {
    "sourceId": "64afe0d6-53d7-4930-a830-fcfb4fa08bf7",
    "title": "3 Idiots",
    "year": 2009,
@@ -241,6 +209,32 @@
    "imdbId": "tt0416449",
    "imdbConfidence": "high",
    "tmdbId": 1271,
+   "versions": 1
+  },
+  {
+   "sourceId": "21909ba1-2914-4df5-9480-b92c165e5765",
+   "title": "40 Dates and 40 Nights",
+   "year": 2026,
+   "runtime": 101,
+   "directors": [
+    "Andy Delaney"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "English"
+   ],
+   "categories": [
+    "Hollywood Arrivals",
+    "Romance",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt33219707",
+   "imdbConfidence": "high",
+   "tmdbId": 1431804,
    "versions": 1
   },
   {
@@ -319,31 +313,67 @@
    "versions": 1
   },
   {
-   "sourceId": "e6cc46ed-60c9-4ee2-99e5-4d7e580284e9",
-   "title": "80 for Brady",
-   "year": 2023,
-   "runtime": 98,
+   "sourceId": "8d39d6d6-d456-48a9-86a6-75703c93f844",
+   "title": "8-Bit Christmas",
+   "year": 2021,
+   "runtime": 97,
    "directors": [
-    "Kyle Marvin"
+    "Michael Dowse"
    ],
    "genres": [
-    "Comedy"
+    "Comedy",
+    "Family"
    ],
-   "rating": "PG13",
+   "rating": "PG",
    "languages": [
     "English",
     "French",
-    "Japanese",
+    "German",
+    "Spanish",
+    "Italian",
     "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Spanish"
+    "Brazilian Portuguese"
    ],
    "categories": [
+    "Comedy",
+    "Festive Season",
+    "Gaming Worlds",
+    "Kids"
+   ],
+   "imdbId": "tt11540284",
+   "imdbConfidence": "high",
+   "tmdbId": 802217,
+   "versions": 1
+  },
+  {
+   "sourceId": "d64c2ffe-8263-42ef-bd9b-1a50826cc20a",
+   "title": "A Christmas Story Christmas",
+   "year": 2022,
+   "runtime": 102,
+   "directors": [
+    "Clay Kaytis"
+   ],
+   "genres": [
+    "Family",
     "Comedy"
    ],
-   "imdbId": "tt18079362",
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "Brazilian Portuguese",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt17220704",
    "imdbConfidence": "high",
-   "tmdbId": 942922,
+   "tmdbId": 929340,
    "versions": 1
   },
   {
@@ -378,36 +408,6 @@
    "versions": 1
   },
   {
-   "sourceId": "8adde2c1-47bc-4b89-834d-9778da03b99c",
-   "title": "A Haunting in Venice",
-   "year": 2023,
-   "runtime": 120,
-   "directors": [
-    "Kenneth Branagh"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt22687790",
-   "imdbConfidence": "high",
-   "tmdbId": 945729,
-   "versions": 1
-  },
-  {
    "sourceId": "f4bccd87-970f-476e-af65-e29d0092e507",
    "title": "A Minecraft Movie",
    "year": 2025,
@@ -431,62 +431,12 @@
     "Korean"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt3566834",
    "imdbConfidence": "high",
    "tmdbId": 950387,
-   "versions": 1
-  },
-  {
-   "sourceId": "352f12c3-5ac9-4194-8730-25b817acb2d4",
-   "title": "A Pale View of Hills",
-   "year": 2025,
-   "runtime": 123,
-   "directors": [
-    "Kei Ishikawa"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "Japanese"
-   ],
-   "categories": [
-    "Asian Cinema",
-    "Drama"
-   ],
-   "imdbId": "tt33253688",
-   "imdbConfidence": "high",
-   "tmdbId": 1337985,
-   "versions": 1
-  },
-  {
-   "sourceId": "6b598947-dbcf-4858-babc-8d0e0c645d9c",
-   "title": "A Private Life",
-   "year": 2024,
-   "runtime": 107,
-   "directors": [
-    "Rebecca Zlotowski"
-   ],
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "rating": "R",
-   "languages": [
-    "French"
-   ],
-   "categories": [
-    "Drama",
-    "European Cinema"
-   ],
-   "imdbId": "tt33852162",
-   "imdbConfidence": "high",
-   "tmdbId": 1290432,
    "versions": 1
   },
   {
@@ -512,7 +462,6 @@
     "Thai"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt8332922",
@@ -542,7 +491,6 @@
     "Hindi"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt13433802",
@@ -576,6 +524,31 @@
    "imdbId": "tt21823606",
    "imdbConfidence": "high",
    "tmdbId": 1013850,
+   "versions": 1
+  },
+  {
+   "sourceId": "477d5dfe-bedb-4590-818d-5ea03de8755e",
+   "title": "A Son",
+   "year": 2026,
+   "runtime": 94,
+   "directors": [
+    "Nacho La Casa"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Spanish"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Drama",
+    "European Cinema"
+   ],
+   "imdbId": null,
+   "imdbConfidence": "low",
+   "tmdbId": null,
    "versions": 1
   },
   {
@@ -632,7 +605,6 @@
     "Japanese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt12427158",
@@ -658,7 +630,6 @@
     "English"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Comedy",
     "Critically Acclaimed",
     "World Cinema"
@@ -689,12 +660,36 @@
     "Spanish"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt3387266",
    "imdbConfidence": "high",
    "tmdbId": 347026,
+   "versions": 1
+  },
+  {
+   "sourceId": "f794326f-fb46-41cb-b4b6-8b4520d3ed5b",
+   "title": "Aarpar",
+   "year": 2025,
+   "runtime": 126,
+   "directors": [
+    "Gaurav Patki"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Marathi"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Indian Cinema",
+    "Romance"
+   ],
+   "imdbId": "tt34986595",
+   "imdbConfidence": "high",
+   "tmdbId": 1539463,
    "versions": 1
   },
   {
@@ -940,6 +935,40 @@
    "versions": 1
   },
   {
+   "sourceId": "08493c81-684d-440c-b694-05447773844e",
+   "title": "American Made",
+   "year": 2017,
+   "runtime": 113,
+   "directors": [
+    "Doug Liman"
+   ],
+   "genres": [
+    "Action",
+    "Biography",
+    "Thriller"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "Latin American Spanish",
+    "German",
+    "Spanish",
+    "Brazilian Portuguese",
+    "Korean"
+   ],
+   "categories": [
+    "Action",
+    "BA Highlights",
+    "Critically Acclaimed"
+   ],
+   "imdbId": "tt3532216",
+   "imdbConfidence": "high",
+   "tmdbId": 337170,
+   "versions": 1
+  },
+  {
    "sourceId": "7cd38e54-b27d-469f-b853-f3a2e965ebd7",
    "title": "American Pie",
    "year": 1999,
@@ -998,35 +1027,6 @@
    "versions": 1
   },
   {
-   "sourceId": "9177674b-7bf2-46b7-8768-8f716b231f9c",
-   "title": "Amsterdam",
-   "year": 2022,
-   "runtime": 134,
-   "directors": [
-    "David O. Russell"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Japanese"
-   ],
-   "categories": [
-    "Comedy"
-   ],
-   "imdbId": "tt10304142",
-   "imdbConfidence": "high",
-   "tmdbId": 664469,
-   "versions": 1
-  },
-  {
    "sourceId": "fbabf65d-4b11-4009-8170-1b2750877c0e",
    "title": "Anna Karenina",
    "year": 2012,
@@ -1055,36 +1055,6 @@
    "imdbId": "tt1781769",
    "imdbConfidence": "high",
    "tmdbId": 96724,
-   "versions": 1
-  },
-  {
-   "sourceId": "a2be7f93-f9c0-4bdd-8b9a-d94ded4d73da",
-   "title": "Annabelle: Creation",
-   "year": 2017,
-   "runtime": 109,
-   "directors": [
-    "David F. Sandberg"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt5140878",
-   "imdbConfidence": "high",
-   "tmdbId": 396422,
    "versions": 1
   },
   {
@@ -1150,6 +1120,75 @@
    "versions": 1
   },
   {
+   "sourceId": "da362427-aa19-4eb1-852e-916f2141b832",
+   "title": "Arthur Christmas",
+   "year": 2011,
+   "runtime": 97,
+   "directors": [
+    "Sarah Smith",
+    "Barry Cook"
+   ],
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Brazilian Portuguese",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Korean"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Best of British",
+    "Festive Season",
+    "Kids"
+   ],
+   "imdbId": "tt1430607",
+   "imdbConfidence": "high",
+   "tmdbId": 51052,
+   "versions": 1
+  },
+  {
+   "sourceId": "33c6b127-979a-46d1-90b6-eaed836684c5",
+   "title": "Assassin's Creed",
+   "year": 2016,
+   "runtime": 115,
+   "directors": [
+    "Justin Kurzel"
+   ],
+   "genres": [
+    "SciFi",
+    "Action",
+    "Adventure"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "Action",
+    "Gaming Worlds"
+   ],
+   "imdbId": "tt2094766",
+   "imdbConfidence": "high",
+   "tmdbId": 121856,
+   "versions": 1
+  },
+  {
    "sourceId": "f059d963-a873-4fe9-8584-b9eb3b263a5d",
    "title": "Avatar",
    "year": 2009,
@@ -1180,31 +1219,30 @@
    "versions": 1
   },
   {
-   "sourceId": "d6532462-da7a-4d7c-8927-d0f8e155baca",
-   "title": "Avatar: The Way of Water",
-   "year": 2022,
-   "runtime": 193,
+   "sourceId": "904ca228-54f0-4112-b28f-1b8d32e98ac1",
+   "title": "Baazigar",
+   "year": 1993,
+   "runtime": 177,
    "directors": [
-    "James Cameron"
+    "Abbas Alibhai Burmawalla",
+    "Mastan Alibhai Burmawalla"
    ],
    "genres": [
-    "Action"
+    "Drama",
+    "Romance"
    ],
-   "rating": "PG13",
+   "rating": "NotRated",
    "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Brazilian Portuguese",
-    "Japanese"
+    "Hindi"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Indian Cinema",
+    "Thriller"
    ],
-   "imdbId": "tt1630029",
+   "imdbId": "tt0106333",
    "imdbConfidence": "high",
-   "tmdbId": 76600,
+   "tmdbId": 19657,
    "versions": 1
   },
   {
@@ -1239,35 +1277,6 @@
    "imdbId": "tt3890160",
    "imdbConfidence": "high",
    "tmdbId": 339403,
-   "versions": 1
-  },
-  {
-   "sourceId": "3ba43def-aab1-47f6-bb2b-d24d8ec5fedf",
-   "title": "Back to Black",
-   "year": 2024,
-   "runtime": 123,
-   "directors": [
-    "Sam Taylor-Johnson"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Best of British",
-    "Drama"
-   ],
-   "imdbId": "tt21261712",
-   "imdbConfidence": "high",
-   "tmdbId": 998846,
    "versions": 1
   },
   {
@@ -1404,8 +1413,6 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
-    "Halloween Hits",
     "Hollywood Arrivals",
     "Thriller"
    ],
@@ -1489,7 +1496,6 @@
    ],
    "categories": [
     "Critically Acclaimed",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt15791034",
@@ -1529,6 +1535,35 @@
    "versions": 1
   },
   {
+   "sourceId": "1330436a-f21d-49d1-95f8-fc0abcdc16e6",
+   "title": "Batman: Knightfall Part 1",
+   "year": 2026,
+   "runtime": 78,
+   "directors": [
+    "Jeff Wamester"
+   ],
+   "genres": [
+    "Action",
+    "Animation"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Action",
+    "Hollywood Arrivals",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt32333324",
+   "imdbConfidence": "high",
+   "tmdbId": 1560520,
+   "versions": 1
+  },
+  {
    "sourceId": "1a14f29f-f269-4af8-b5c0-3d16ba8c2ec8",
    "title": "Battleship",
    "year": 2012,
@@ -1552,7 +1587,8 @@
     "Japanese"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt1440129",
    "imdbConfidence": "high",
@@ -1610,8 +1646,6 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt13223398",
@@ -1643,8 +1677,7 @@
     "Russian"
    ],
    "categories": [
-    "Comedy",
-    "Halloween Hits"
+    "Comedy"
    ],
    "imdbId": "tt2049403",
    "imdbConfidence": "high",
@@ -1675,35 +1708,6 @@
    "imdbId": "tt1291580",
    "imdbConfidence": "high",
    "tmdbId": 119675,
-   "versions": 1
-  },
-  {
-   "sourceId": "a6e18581-d970-4fb4-9172-79a9e0cf6a8d",
-   "title": "Belfast",
-   "year": 2021,
-   "runtime": 98,
-   "directors": [
-    "Kenneth Branagh"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Drama"
-   ],
-   "imdbId": "tt12789558",
-   "imdbConfidence": "high",
-   "tmdbId": 777270,
    "versions": 1
   },
   {
@@ -1777,7 +1781,6 @@
     "Bangla"
    ],
    "categories": [
-    "Halloween Hits",
     "Indian Cinema",
     "Thriller"
    ],
@@ -1870,37 +1873,11 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt7349662",
    "imdbConfidence": "high",
    "tmdbId": 487558,
-   "versions": 1
-  },
-  {
-   "sourceId": "0217609b-2abc-4474-b133-a99e703ebd12",
-   "title": "Black Showman",
-   "year": 2025,
-   "runtime": 127,
-   "directors": [
-    "Akira Tanaka"
-   ],
-   "genres": [
-    "Crime",
-    "Mystery"
-   ],
-   "rating": "NotRated",
-   "languages": [
-    "Japanese"
-   ],
-   "categories": [
-    "Asian Cinema",
-    "Thriller"
-   ],
-   "imdbId": "tt38013071",
-   "imdbConfidence": "medium",
-   "tmdbId": 1369010,
    "versions": 1
   },
   {
@@ -1961,6 +1938,33 @@
    "imdbId": "tt1856101",
    "imdbConfidence": "high",
    "tmdbId": 335984,
+   "versions": 1
+  },
+  {
+   "sourceId": "1de06479-187b-4e6b-8164-252119e934f3",
+   "title": "Blades Of The Guardians: Wind Rises In The Desert",
+   "year": 2026,
+   "runtime": 126,
+   "directors": [
+    "Woo-Ping Yuen"
+   ],
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": "R",
+   "languages": [
+    "Mandarin"
+   ],
+   "categories": [
+    "Action",
+    "Asian Cinema",
+    "BA Highlights"
+   ],
+   "imdbId": "tt32649961",
+   "imdbConfidence": "high",
+   "tmdbId": 1305781,
    "versions": 1
   },
   {
@@ -2054,36 +2058,6 @@
    "imdbId": "tt9362930",
    "imdbConfidence": "high",
    "tmdbId": 565770,
-   "versions": 1
-  },
-  {
-   "sourceId": "916e3096-cae2-4797-a418-6cdfc7458e85",
-   "title": "Bob Marley: One Love",
-   "year": 2024,
-   "runtime": 107,
-   "directors": [
-    "Reinaldo Marcus Green"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Celebrating Black Cinema",
-    "Drama"
-   ],
-   "imdbId": "tt8521778",
-   "imdbConfidence": "high",
-   "tmdbId": 802219,
    "versions": 1
   },
   {
@@ -2388,6 +2362,38 @@
    "versions": 1
   },
   {
+   "sourceId": "e97d9081-0114-4a51-9762-7cf9616e6d8e",
+   "title": "Candy Cane Lane",
+   "year": 2023,
+   "runtime": 117,
+   "directors": [
+    "Reginald Hudlin"
+   ],
+   "genres": [
+    "Family",
+    "Comedy",
+    "Fantasy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Latin American Spanish",
+    "Italian",
+    "Japanese",
+    "Turkish"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt21328106",
+   "imdbConfidence": "high",
+   "tmdbId": 1022964,
+   "versions": 1
+  },
+  {
    "sourceId": "14be5385-4627-4574-907f-79440ab607f3",
    "title": "Casa Grande: The Movie",
    "year": 2026,
@@ -2437,12 +2443,97 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Comedy"
    ],
    "imdbId": "tt1489889",
    "imdbConfidence": "high",
    "tmdbId": 302699,
+   "versions": 1
+  },
+  {
+   "sourceId": "033437f0-5bd0-43b8-96b2-0fad68f04790",
+   "title": "ChaO",
+   "year": 2026,
+   "runtime": 89,
+   "directors": [
+    "Yasuhiro Aoki"
+   ],
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "Japanese"
+   ],
+   "categories": [
+    "Asian Cinema",
+    "BA Highlights",
+    "Comedy"
+   ],
+   "imdbId": "tt36592916",
+   "imdbConfidence": "high",
+   "tmdbId": 1419053,
+   "versions": 1
+  },
+  {
+   "sourceId": "66324d28-3ede-4ae7-a565-b1c38d7475bd",
+   "title": "Chak De! India",
+   "year": 2007,
+   "runtime": 142,
+   "directors": [
+    "Shimit Amin"
+   ],
+   "genres": [
+    "Drama",
+    "Family",
+    "Sports"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "Hindi"
+   ],
+   "categories": [
+    "Critically Acclaimed",
+    "Drama",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt0871510",
+   "imdbConfidence": "high",
+   "tmdbId": 14163,
+   "versions": 1
+  },
+  {
+   "sourceId": "74d38c40-931d-4059-bc55-9d7130dbd278",
+   "title": "Challengers",
+   "year": 2024,
+   "runtime": 131,
+   "directors": [
+    "Luca Guadagnino"
+   ],
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sports"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "Brazilian Portuguese",
+    "German",
+    "Latin American Spanish",
+    "Japanese"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Romance"
+   ],
+   "imdbId": "tt16426418",
+   "imdbConfidence": "high",
+   "tmdbId": 937287,
    "versions": 1
   },
   {
@@ -2468,38 +2559,6 @@
    "imdbId": "tt36538449",
    "imdbConfidence": "high",
    "tmdbId": 1566511,
-   "versions": 1
-  },
-  {
-   "sourceId": "46dffc52-f692-4bdf-83ea-2799c01d69a8",
-   "title": "Chinatown",
-   "year": 1974,
-   "runtime": 130,
-   "directors": [
-    "Roman Polanski"
-   ],
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Spanish",
-    "Italian",
-    "Latin American Spanish"
-   ],
-   "categories": [
-    "Critically Acclaimed",
-    "Thriller"
-   ],
-   "imdbId": "tt0071315",
-   "imdbConfidence": "high",
-   "tmdbId": 829,
    "versions": 1
   },
   {
@@ -2557,32 +2616,6 @@
    "imdbId": "tt0800320",
    "imdbConfidence": "high",
    "tmdbId": 18823,
-   "versions": 1
-  },
-  {
-   "sourceId": "ebc27953-9def-4904-ad02-e58edbd1b8a5",
-   "title": "Cold Storage",
-   "year": 2026,
-   "runtime": 99,
-   "directors": [
-    "Jonny Campbell"
-   ],
-   "genres": [
-    "Comedy",
-    "Horror",
-    "SciFi"
-   ],
-   "rating": "R",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Comedy",
-    "Halloween Hits"
-   ],
-   "imdbId": "tt8879928",
-   "imdbConfidence": "high",
-   "tmdbId": 696393,
    "versions": 1
   },
   {
@@ -2675,6 +2708,55 @@
    "versions": 1
   },
   {
+   "sourceId": "9724f578-c36c-4de8-812b-a02e44f10b17",
+   "title": "Coolie",
+   "year": 2025,
+   "runtime": 161,
+   "directors": [
+    "Lokesh Kanagaraj"
+   ],
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Tamil"
+   ],
+   "categories": [
+    "Action",
+    "BA Highlights",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt27441481",
+   "imdbConfidence": "high",
+   "tmdbId": 1153399,
+   "versions": 1
+  },
+  {
+   "sourceId": "64a1dac0-ef23-4189-aba5-2c6705269c1c",
+   "title": "Cop Car",
+   "year": 2015,
+   "runtime": 88,
+   "directors": [
+    "Jon Watts"
+   ],
+   "genres": [
+    "Thriller"
+   ],
+   "rating": "R",
+   "languages": [
+    "English"
+   ],
+   "categories": [
+    "Thriller"
+   ],
+   "imdbId": "tt3813310",
+   "imdbConfidence": "high",
+   "tmdbId": 310133,
+   "versions": 1
+  },
+  {
    "sourceId": "91c492f5-a355-413e-a074-48ab8aad9f60",
    "title": "Couples Retreat",
    "year": 2009,
@@ -2725,7 +2807,6 @@
     "Russian"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt8364368",
@@ -2786,7 +2867,6 @@
     "Thai"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt3076658",
@@ -2816,7 +2896,6 @@
     "Korean"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt6343314",
@@ -2913,6 +2992,91 @@
    "versions": 1
   },
   {
+   "sourceId": "8214f819-e43b-4152-abd8-508c5e8a18f9",
+   "title": "DSP Dev 2",
+   "year": 2026,
+   "runtime": 136,
+   "directors": [
+    "Mandeep Benipal"
+   ],
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "Punjabi"
+   ],
+   "categories": [
+    "Drama",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt39367480",
+   "imdbConfidence": "high",
+   "tmdbId": null,
+   "versions": 1
+  },
+  {
+   "sourceId": "86eee118-dd40-44a5-a50b-81e0479677c6",
+   "title": "Daddy's Home",
+   "year": 2015,
+   "runtime": 96,
+   "directors": [
+    "Sean Anders"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "Comedy"
+   ],
+   "imdbId": "tt1528854",
+   "imdbConfidence": "high",
+   "tmdbId": 274167,
+   "versions": 1
+  },
+  {
+   "sourceId": "fe497fe9-a4ec-4ac9-aaa3-51eaecdf2980",
+   "title": "Daddy's Home 2",
+   "year": 2017,
+   "runtime": 99,
+   "directors": [
+    "Sean Anders"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese",
+    "Korean"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt5657846",
+   "imdbConfidence": "high",
+   "tmdbId": 419680,
+   "versions": 1
+  },
+  {
    "sourceId": "fb4f4ec1-8d4e-45f1-89b2-c436878950fc",
    "title": "Dakuaan Da Munda 3",
    "year": 2025,
@@ -2962,8 +3126,7 @@
     "Japanese"
    ],
    "categories": [
-    "Comedy",
-    "Halloween Hits"
+    "Comedy"
    ],
    "imdbId": "tt1077368",
    "imdbConfidence": "high",
@@ -3076,7 +3239,8 @@
     "Spanish"
    ],
    "categories": [
-    "Comedy"
+    "Comedy",
+    "Festive Season"
    ],
    "imdbId": "tt2396431",
    "imdbConfidence": "high",
@@ -3108,7 +3272,6 @@
     "Japanese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Thriller"
    ],
    "imdbId": "tt0453467",
@@ -3169,6 +3332,137 @@
    "versions": 1
   },
   {
+   "sourceId": "3ce15658-aa50-434b-aab8-8c0599ecab8f",
+   "title": "Despicable Me",
+   "year": 2010,
+   "runtime": 94,
+   "directors": [
+    "Pierre Coffin",
+    "Chris Renaud"
+   ],
+   "genres": [
+    "Family",
+    "Animation",
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "Kids"
+   ],
+   "imdbId": "tt1323594",
+   "imdbConfidence": "high",
+   "tmdbId": 20352,
+   "versions": 1
+  },
+  {
+   "sourceId": "987444bb-4bcd-458a-b715-f3c3ffe489d6",
+   "title": "Despicable Me 2",
+   "year": 2013,
+   "runtime": 98,
+   "directors": [
+    "Pierre Coffin",
+    "Chris Renaud"
+   ],
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "Kids"
+   ],
+   "imdbId": "tt1690953",
+   "imdbConfidence": "high",
+   "tmdbId": 93456,
+   "versions": 1
+  },
+  {
+   "sourceId": "c12adfdd-b1bb-416a-aa3d-1d0c2cbd41cd",
+   "title": "Despicable Me 3",
+   "year": 2017,
+   "runtime": 89,
+   "directors": [
+    "Pierre Coffin",
+    "Kyle Balda"
+   ],
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "Kids"
+   ],
+   "imdbId": "tt3469046",
+   "imdbConfidence": "high",
+   "tmdbId": 324852,
+   "versions": 1
+  },
+  {
+   "sourceId": "53697e41-94e6-43d9-a330-730b794d9267",
+   "title": "Despicable Me 4",
+   "year": 2024,
+   "runtime": 94,
+   "directors": [
+    "Chris Renaud",
+    "Patrick Delage"
+   ],
+   "genres": [
+    "Animation",
+    "Adventure"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Kids"
+   ],
+   "imdbId": "tt7510222",
+   "imdbConfidence": "high",
+   "tmdbId": 519182,
+   "versions": 1
+  },
+  {
    "sourceId": "f204ba2c-52d9-4992-b984-964649280aa8",
    "title": "Dhadak 2",
    "year": 2025,
@@ -3218,32 +3512,29 @@
    "versions": 1
   },
   {
-   "sourceId": "be112727-b8c2-40e2-a376-9f39b4112dff",
-   "title": "Die Hard",
-   "year": 1988,
-   "runtime": 132,
+   "sourceId": "ee82150c-8722-4176-adc7-0fc8265bf61a",
+   "title": "Dilwale Dulhania Le Jayenge",
+   "year": 1995,
+   "runtime": 189,
    "directors": [
-    "John McTiernan"
+    "Aditya Chopra"
    ],
    "genres": [
-    "Action"
+    "Romance",
+    "Drama"
    ],
-   "rating": "R",
+   "rating": "NotRated",
    "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
+    "Hindi"
    ],
    "categories": [
-    "Action"
+    "Critically Acclaimed",
+    "Indian Cinema",
+    "Romance"
    ],
-   "imdbId": "tt0095016",
+   "imdbId": "tt0112870",
    "imdbConfidence": "high",
-   "tmdbId": 562,
+   "tmdbId": 19404,
    "versions": 1
   },
   {
@@ -3307,36 +3598,6 @@
    "imdbId": "tt36302733",
    "imdbConfidence": "high",
    "tmdbId": 1396869,
-   "versions": 1
-  },
-  {
-   "sourceId": "fddfed5a-ecf6-40ee-966c-00453ad047ae",
-   "title": "Doctor Sleep",
-   "year": 2019,
-   "runtime": 152,
-   "directors": [
-    "Mike Flanagan"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt5606664",
-   "imdbConfidence": "high",
-   "tmdbId": 501170,
    "versions": 1
   },
   {
@@ -3456,29 +3717,35 @@
    "versions": 1
   },
   {
-   "sourceId": "a32d5f70-139e-4211-a4a6-e061c4e7f7b4",
-   "title": "Dongji Rescue",
-   "year": 2025,
-   "runtime": 134,
+   "sourceId": "9368ac52-857d-42b7-8834-ab3df26c2665",
+   "title": "Dora and the Lost City of Gold",
+   "year": 2019,
+   "runtime": 102,
    "directors": [
-    "Guan Hu",
-    "Fei Zhenxiang"
+    "James Bobin"
    ],
    "genres": [
-    "Drama",
-    "Action"
+    "Adventure",
+    "Family"
    ],
-   "rating": "NotRated",
+   "rating": "PG",
    "languages": [
-    "Chinese"
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese",
+    "Korean"
    ],
    "categories": [
     "Action",
-    "Asian Cinema"
+    "Kids"
    ],
-   "imdbId": "tt32634271",
+   "imdbId": "tt7547410",
    "imdbConfidence": "high",
-   "tmdbId": 1305653,
+   "tmdbId": 499701,
    "versions": 1
   },
   {
@@ -3509,6 +3776,71 @@
    "imdbId": "tt31888477",
    "imdbConfidence": "high",
    "tmdbId": 1289936,
+   "versions": 1
+  },
+  {
+   "sourceId": "2510cb9e-3bea-4b8b-98d2-a91a32cd5023",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "runtime": 105,
+   "directors": [
+    "Ron Howard"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Latin American Spanish",
+    "Japanese",
+    "Korean",
+    "Russian"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": null,
+   "imdbConfidence": "low",
+   "tmdbId": null,
+   "versions": 1
+  },
+  {
+   "sourceId": "7d8f960e-f519-4319-825c-6b0f4086a689",
+   "title": "Dr. Seuss' The Grinch",
+   "year": 2018,
+   "runtime": 86,
+   "directors": [
+    "Scott Mosier",
+    "Yarrow Cheney"
+   ],
+   "genres": [
+    "Family",
+    "Animation",
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Japanese",
+    "Korean"
+   ],
+   "categories": [
+    "Festive Season",
+    "Kids"
+   ],
+   "imdbId": "tt2709692",
+   "imdbConfidence": "high",
+   "tmdbId": 360920,
    "versions": 1
   },
   {
@@ -3552,7 +3884,6 @@
     "French"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt0097239",
@@ -3641,7 +3972,8 @@
     "Thai"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "BA Highlights"
    ],
    "imdbId": "tt1160419",
    "imdbConfidence": "high",
@@ -3670,7 +4002,8 @@
     "Thai"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "BA Highlights"
    ],
    "imdbId": "tt15239678",
    "imdbConfidence": "high",
@@ -3964,6 +4297,41 @@
    "versions": 1
   },
   {
+   "sourceId": "52500a85-2c92-4e15-9a5e-aeafe19d8e97",
+   "title": "Elf",
+   "year": 2003,
+   "runtime": 96,
+   "directors": [
+    "Jon Favreau"
+   ],
+   "genres": [
+    "Family",
+    "Comedy",
+    "Fantasy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Brazilian Portuguese",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Japanese"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Comedy",
+    "Festive Season",
+    "Kids"
+   ],
+   "imdbId": "tt0319343",
+   "imdbConfidence": "high",
+   "tmdbId": 10719,
+   "versions": 1
+  },
+  {
    "sourceId": "94f17d76-4c80-46d4-b0d3-b0fff92eb94e",
    "title": "Elvis",
    "year": 2022,
@@ -4215,7 +4583,6 @@
    "categories": [
     "Asian Cinema",
     "Critically Acclaimed",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt27802490",
@@ -4479,7 +4846,6 @@
     "Thai"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt9619824",
@@ -4539,7 +4905,6 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Comedy"
    ],
    "imdbId": "tt3401882",
@@ -4569,7 +4934,7 @@
     "Thai"
    ],
    "categories": [
-    "Halloween Hits",
+    "Gaming Worlds",
     "Thriller"
    ],
    "imdbId": "tt4589218",
@@ -4687,7 +5052,6 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": null,
@@ -4720,7 +5084,8 @@
     "Turkish"
    ],
    "categories": [
-    "Comedy"
+    "Comedy",
+    "Gaming Worlds"
    ],
    "imdbId": "tt6264654",
    "imdbConfidence": "high",
@@ -4981,7 +5346,6 @@
     "Korean"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
     "Drama"
    ],
@@ -5014,8 +5378,6 @@
     "Korean"
    ],
    "categories": [
-    "Celebrating Black Cinema",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt5052448",
@@ -5147,8 +5509,7 @@
    ],
    "categories": [
     "Drama",
-    "Hollywood Arrivals",
-    "Top 10 Movies"
+    "Hollywood Arrivals"
    ],
    "imdbId": "tt32432654",
    "imdbConfidence": "high",
@@ -5175,7 +5536,6 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Comedy"
    ],
    "imdbId": "tt3564472",
@@ -5328,34 +5688,34 @@
    "versions": 1
   },
   {
-   "sourceId": "669d367d-2841-43ef-a148-4b516857b51b",
-   "title": "Gone Baby Gone",
-   "year": 2007,
-   "runtime": 114,
+   "sourceId": "cf831b67-c06b-4f40-91de-d3207e40de3c",
+   "title": "Going in Style",
+   "year": 2017,
+   "runtime": 96,
    "directors": [
-    "Ben Affleck"
+    "Zach Braff"
    ],
    "genres": [
-    "Mystery",
-    "Thriller"
+    "Comedy",
+    "Crime"
    ],
-   "rating": "R",
+   "rating": "PG13",
    "languages": [
     "English",
-    "Spanish",
     "French",
-    "Japanese",
     "German",
+    "Italian",
+    "Spanish",
     "Latin American Spanish",
     "Brazilian Portuguese",
-    "Russian"
+    "Japanese"
    ],
    "categories": [
-    "Drama"
+    "Comedy"
    ],
-   "imdbId": "tt0452623",
+   "imdbId": "tt2568862",
    "imdbConfidence": "high",
-   "tmdbId": 4771,
+   "tmdbId": 353070,
    "versions": 1
   },
   {
@@ -5447,30 +5807,6 @@
    "versions": 1
   },
   {
-   "sourceId": "e95e3c21-2b69-4471-a726-2db727cb5ad6",
-   "title": "Gremlins",
-   "year": 1984,
-   "runtime": 106,
-   "directors": [
-    "Joe Dante"
-   ],
-   "genres": [
-    "Family"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt0087363",
-   "imdbConfidence": "high",
-   "tmdbId": 927,
-   "versions": 1
-  },
-  {
    "sourceId": "c93151f3-4993-4128-9e61-b575a911373f",
    "title": "Grow",
    "year": 2025,
@@ -5527,6 +5863,35 @@
    "versions": 1
   },
   {
+   "sourceId": "91307a11-ba55-4a4d-95f0-bb99d6af9e2e",
+   "title": "Grumpy Old Men",
+   "year": 1993,
+   "runtime": 103,
+   "directors": [
+    "Donald Petrie"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt0107050",
+   "imdbConfidence": "high",
+   "tmdbId": 11520,
+   "versions": 1
+  },
+  {
    "sourceId": "81777315-bc7b-4b11-b16f-18db319a8f66",
    "title": "Gundi: Legend of Love",
    "year": 2024,
@@ -5543,7 +5908,6 @@
     "Bulgarian"
    ],
    "categories": [
-    "BA Highlights",
     "Critically Acclaimed",
     "Drama",
     "European Cinema"
@@ -5580,6 +5944,36 @@
    "versions": 1
   },
   {
+   "sourceId": "cec3cf0e-8dc5-4fd6-8d73-893c0399566d",
+   "title": "Hamlet",
+   "year": 2026,
+   "runtime": 114,
+   "directors": [
+    "Aneil Karia"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "German",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Turkish"
+   ],
+   "categories": [
+    "Best of British",
+    "Drama",
+    "Hollywood Arrivals",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt7798632",
+   "imdbConfidence": "medium",
+   "tmdbId": 843342,
+   "versions": 1
+  },
+  {
    "sourceId": "1212b5dd-7ec8-42d0-9dc3-b55327ef4165",
    "title": "Hamnet",
    "year": 2025,
@@ -5610,6 +6004,37 @@
    "versions": 1
   },
   {
+   "sourceId": "823ff71b-f082-4fc1-86c4-300238952e2b",
+   "title": "Hanging by a Wire",
+   "year": 2026,
+   "runtime": 98,
+   "directors": [
+    "Mohammed Ali Naqvi"
+   ],
+   "genres": [
+    "Documentary"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "English",
+    "French",
+    "Brazilian Portuguese",
+    "German",
+    "Spanish",
+    "Latin American Spanish"
+   ],
+   "categories": [
+    "Critically Acclaimed",
+    "Hollywood Arrivals",
+    "Thriller",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt37405791",
+   "imdbConfidence": "high",
+   "tmdbId": 1480856,
+   "versions": 1
+  },
+  {
    "sourceId": "c7f28c41-4a2d-4c00-bffa-5eb69946a9e5",
    "title": "Happy Death Day",
    "year": 2017,
@@ -5632,7 +6057,6 @@
     "Japanese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt5308322",
@@ -5666,7 +6090,6 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt8155288",
@@ -5690,7 +6113,6 @@
     "Hindi"
    ],
    "categories": [
-    "BA Highlights",
     "Drama",
     "Indian Cinema"
    ],
@@ -5721,7 +6143,6 @@
     "Korean"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
     "Drama"
    ],
@@ -6039,7 +6460,6 @@
     "Spanish"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
     "Drama"
    ],
@@ -6075,6 +6495,39 @@
    "versions": 1
   },
   {
+   "sourceId": "be39b738-bf57-49c7-83b9-dc148ac69df5",
+   "title": "Hitman",
+   "year": 2007,
+   "runtime": 92,
+   "directors": [
+    "Xavier Gens"
+   ],
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "Brazilian Portuguese",
+    "German",
+    "Spanish",
+    "Latin American Spanish",
+    "Japanese"
+   ],
+   "categories": [
+    "Action",
+    "Gaming Worlds"
+   ],
+   "imdbId": "tt0465494",
+   "imdbConfidence": "high",
+   "tmdbId": 1620,
+   "versions": 1
+  },
+  {
    "sourceId": "a79e4160-0ad7-42ea-9333-8d9e0e207c21",
    "title": "Hokum",
    "year": 2026,
@@ -6090,14 +6543,45 @@
     "English"
    ],
    "categories": [
-    "Halloween Hits",
     "Hollywood Arrivals",
-    "Thriller",
-    "Top 10 Movies"
+    "Thriller"
    ],
    "imdbId": "tt35672862",
    "imdbConfidence": "high",
    "tmdbId": 1430077,
+   "versions": 1
+  },
+  {
+   "sourceId": "00046add-80ef-48d2-9e37-873ecaabe7c4",
+   "title": "Home Alone",
+   "year": 1990,
+   "runtime": 102,
+   "directors": [
+    "Chris Columbus"
+   ],
+   "genres": [
+    "Family",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt0099785",
+   "imdbConfidence": "high",
+   "tmdbId": 771,
    "versions": 1
   },
   {
@@ -6388,29 +6872,6 @@
    "versions": 1
   },
   {
-   "sourceId": "12deed61-d8cf-46d2-b1d0-9434cd4e622b",
-   "title": "Hypnotic",
-   "year": 2023,
-   "runtime": 92,
-   "directors": [
-    "Robert Rodriguez"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "R",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Thriller"
-   ],
-   "imdbId": "tt8080204",
-   "imdbConfidence": "high",
-   "tmdbId": 536437,
-   "versions": 1
-  },
-  {
    "sourceId": "38feb8f2-69c4-4abb-8dbf-a44113f2826a",
    "title": "I Call Him Dog",
    "year": 2026,
@@ -6495,6 +6956,29 @@
    "versions": 1
   },
   {
+   "sourceId": "70906b26-164b-46a7-ac86-27af26b652a3",
+   "title": "Impractical Jokers: The Movie",
+   "year": 2020,
+   "runtime": 92,
+   "directors": [
+    "Chris Henchy"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English"
+   ],
+   "categories": [
+    "Comedy"
+   ],
+   "imdbId": "tt9208444",
+   "imdbConfidence": "high",
+   "tmdbId": 566927,
+   "versions": 1
+  },
+  {
    "sourceId": "4608082e-7e04-463f-8bde-287ccd023aaa",
    "title": "In the Grey",
    "year": 2026,
@@ -6520,6 +7004,38 @@
    "imdbId": "tt27681354",
    "imdbConfidence": "high",
    "tmdbId": 1122573,
+   "versions": 1
+  },
+  {
+   "sourceId": "ec7dfc5e-2678-4bed-9cb7-5d25a98f169e",
+   "title": "In the Heart of the Sea",
+   "year": 2015,
+   "runtime": 121,
+   "directors": [
+    "Ron Howard"
+   ],
+   "genres": [
+    "Action",
+    "Adventure",
+    "Biography",
+    "Drama"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Hollywood Arrivals"
+   ],
+   "imdbId": "tt1390411",
+   "imdbConfidence": "high",
+   "tmdbId": 205775,
    "versions": 1
   },
   {
@@ -6556,35 +7072,6 @@
    "imdbId": "tt1321510",
    "imdbConfidence": "high",
    "tmdbId": 467909,
-   "versions": 1
-  },
-  {
-   "sourceId": "a947d820-b1ff-416f-9327-9155b350c265",
-   "title": "Indiana Jones and the Dial of Destiny",
-   "year": 2023,
-   "runtime": 154,
-   "directors": [
-    "James Mangold"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Latin American Spanish",
-    "Spanish",
-    "Thai"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt1462764",
-   "imdbConfidence": "high",
-   "tmdbId": 335977,
    "versions": 1
   },
   {
@@ -6841,7 +7328,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt1396484",
@@ -6873,7 +7359,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt7349950",
@@ -6969,6 +7454,30 @@
    "versions": 1
   },
   {
+   "sourceId": "c1407ca5-42a5-4415-bd6f-034e6fbf4edb",
+   "title": "Jagamerigina Satyam",
+   "year": 2025,
+   "runtime": 136,
+   "directors": [
+    "Tirupathi Pale"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "Telugu"
+   ],
+   "categories": [
+    "Drama",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt26489351",
+   "imdbConfidence": "high",
+   "tmdbId": 1508081,
+   "versions": 1
+  },
+  {
    "sourceId": "f162bc0e-825e-45c2-b9ce-3b4029481142",
    "title": "Jai Mata Ji: Let’s Rock",
    "year": 2025,
@@ -6995,6 +7504,39 @@
    "imdbId": "tt35705898",
    "imdbConfidence": "high",
    "tmdbId": 1478613,
+   "versions": 1
+  },
+  {
+   "sourceId": "16bcc19b-d2e8-49d8-b21a-678afe6aa30f",
+   "title": "Jingle All the Way",
+   "year": 1996,
+   "runtime": 89,
+   "directors": [
+    "Brian Levant"
+   ],
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt0116705",
+   "imdbConfidence": "high",
+   "tmdbId": 9279,
    "versions": 1
   },
   {
@@ -7294,181 +7836,6 @@
    "versions": 1
   },
   {
-   "sourceId": "dc083611-49b3-4a3c-b21f-96345ff02c4d",
-   "title": "Jurassic Park",
-   "year": 1993,
-   "runtime": 127,
-   "directors": [
-    "Steven Spielberg"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt0107290",
-   "imdbConfidence": "high",
-   "tmdbId": 329,
-   "versions": 1
-  },
-  {
-   "sourceId": "e5155480-5ccf-49a7-a1cf-210aed6fab19",
-   "title": "Jurassic Park III",
-   "year": 2001,
-   "runtime": 92,
-   "directors": [
-    "Joe Johnston"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt0163025",
-   "imdbConfidence": "high",
-   "tmdbId": 331,
-   "versions": 1
-  },
-  {
-   "sourceId": "daf427d3-8367-4325-aa3b-0453714734ea",
-   "title": "Jurassic World",
-   "year": 2015,
-   "runtime": 124,
-   "directors": [
-    "Colin Trevorrow"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt0369610",
-   "imdbConfidence": "high",
-   "tmdbId": 135397,
-   "versions": 1
-  },
-  {
-   "sourceId": "e4c95544-f0a8-4e86-b0f7-7b31c467c086",
-   "title": "Jurassic World Dominion",
-   "year": 2022,
-   "runtime": 147,
-   "directors": [
-    "Colin Trevorrow"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt8041270",
-   "imdbConfidence": "high",
-   "tmdbId": 507086,
-   "versions": 1
-  },
-  {
-   "sourceId": "786b5fc5-bf42-4c63-823b-e5bb838089cf",
-   "title": "Jurassic World: Fallen Kingdom",
-   "year": 2018,
-   "runtime": 128,
-   "directors": [
-    "J. A. Bayona"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Korean"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt4881806",
-   "imdbConfidence": "high",
-   "tmdbId": 351286,
-   "versions": 1
-  },
-  {
-   "sourceId": "d7a24b38-d4a8-4b1d-9795-8a3595b525d6",
-   "title": "Jurassic World: Rebirth",
-   "year": 2025,
-   "runtime": 113,
-   "directors": [
-    "Gareth Edwards"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt31036941",
-   "imdbConfidence": "high",
-   "tmdbId": 1234821,
-   "versions": 1
-  },
-  {
    "sourceId": "1e61d753-2d2d-47b8-a4ee-1e859638ade5",
    "title": "Just Mercy",
    "year": 2019,
@@ -7490,36 +7857,11 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt4916630",
    "imdbConfidence": "high",
    "tmdbId": 522212,
-   "versions": 1
-  },
-  {
-   "sourceId": "c31aab5c-8947-4378-b0a8-c23f6824b453",
-   "title": "K-POPS!",
-   "year": 2024,
-   "runtime": 114,
-   "directors": [
-    "Anderson .Paak"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Celebrating Black Cinema",
-    "Comedy"
-   ],
-   "imdbId": "tt19896510",
-   "imdbConfidence": "high",
-   "tmdbId": 972232,
    "versions": 1
   },
   {
@@ -7616,7 +7958,6 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Comedy"
    ],
    "imdbId": "tt4139124",
@@ -7797,7 +8138,6 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt9620288",
@@ -7828,7 +8168,6 @@
     "Russian"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt8272064",
@@ -7912,6 +8251,32 @@
    "imdbId": "tt36774478",
    "imdbConfidence": "high",
    "tmdbId": 1597670,
+   "versions": 1
+  },
+  {
+   "sourceId": "96152883-b060-4dcb-b1cb-8ef401b6f2ff",
+   "title": "Kuch Kuch Hota Hai",
+   "year": 1998,
+   "runtime": 185,
+   "directors": [
+    "Karan Johar"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "rating": "PG",
+   "languages": [
+    "Hindi"
+   ],
+   "categories": [
+    "Critically Acclaimed",
+    "Indian Cinema",
+    "Romance"
+   ],
+   "imdbId": "tt0172684",
+   "imdbConfidence": "high",
+   "tmdbId": 11854,
    "versions": 1
   },
   {
@@ -8086,6 +8451,39 @@
    "versions": 1
   },
   {
+   "sourceId": "247b20bf-3638-40b2-8e93-96c5c8fa243c",
+   "title": "Last Christmas",
+   "year": 2019,
+   "runtime": 102,
+   "directors": [
+    "Paul Feig"
+   ],
+   "genres": [
+    "Romance",
+    "Comedy"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "German",
+    "Italian",
+    "Spanish"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Best of British",
+    "Festive Season",
+    "Romance"
+   ],
+   "imdbId": "tt8623904",
+   "imdbConfidence": "high",
+   "tmdbId": 549053,
+   "versions": 1
+  },
+  {
    "sourceId": "8b38a9ec-84bc-4e74-b7ec-61952fa670af",
    "title": "Lawho Gouranger Naam Rey",
    "year": 2025,
@@ -8132,7 +8530,6 @@
     "Turkish"
    ],
    "categories": [
-    "Halloween Hits",
     "Hollywood Arrivals",
     "Thriller"
    ],
@@ -8227,7 +8624,6 @@
     "Japanese"
    ],
    "categories": [
-    "Halloween Hits",
     "Kids"
    ],
    "imdbId": "tt5548284",
@@ -8260,7 +8656,6 @@
     "Japanese"
    ],
    "categories": [
-    "BA Highlights",
     "Critically Acclaimed",
     "Drama"
    ],
@@ -8325,7 +8720,6 @@
     "Japanese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt5442430",
@@ -8413,7 +8807,6 @@
     "Korean"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt4786282",
@@ -8444,7 +8837,6 @@
     "Turkish"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt21188080",
@@ -8503,12 +8895,64 @@
    ],
    "categories": [
     "Action",
-    "BA Highlights",
     "Indian Cinema"
    ],
    "imdbId": "tt33372494",
    "imdbConfidence": "high",
    "tmdbId": 1290190,
+   "versions": 1
+  },
+  {
+   "sourceId": "7eabbfd6-dfd5-420a-b874-66dea76a82da",
+   "title": "Lokkhikantopur Local",
+   "year": 2025,
+   "runtime": 154,
+   "directors": [
+    "Ram Kamal Mukherjee"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Bangla"
+   ],
+   "categories": [
+    "Drama",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt39054761",
+   "imdbConfidence": "high",
+   "tmdbId": null,
+   "versions": 1
+  },
+  {
+   "sourceId": "4f343e67-5683-4930-a6b3-aba9973e88d4",
+   "title": "Lorne",
+   "year": 2026,
+   "runtime": 101,
+   "directors": [
+    "Morgan Neville"
+   ],
+   "genres": [
+    "Documentary"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Spanish"
+   ],
+   "categories": [
+    "Drama",
+    "Hollywood Arrivals",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt39847629",
+   "imdbConfidence": "high",
+   "tmdbId": 1634949,
    "versions": 1
   },
   {
@@ -8697,35 +9141,6 @@
    "versions": 1
   },
   {
-   "sourceId": "b73af9b2-1402-4523-ac89-4a110f182982",
-   "title": "Lurker",
-   "year": 2025,
-   "runtime": 100,
-   "directors": [
-    "Alex Russell"
-   ],
-   "genres": [
-    "Crime",
-    "Drama",
-    "Music",
-    "Thriller"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "German",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Thriller"
-   ],
-   "imdbId": "tt13651462",
-   "imdbConfidence": "high",
-   "tmdbId": 1264573,
-   "versions": 1
-  },
-  {
    "sourceId": "5e8d1213-ed55-4c96-80d9-7f90ddee061c",
    "title": "M3GAN",
    "year": 2022,
@@ -8748,7 +9163,6 @@
     "Spanish"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt8760708",
@@ -8778,7 +9192,6 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt26342662",
@@ -8894,7 +9307,6 @@
     "Thai"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt3811906",
@@ -8989,35 +9401,6 @@
    "imdbId": "tt33053905",
    "imdbConfidence": "high",
    "tmdbId": 1553884,
-   "versions": 1
-  },
-  {
-   "sourceId": "35718ba0-198e-4a4c-9b4a-7713db0b3b16",
-   "title": "Marty Supreme",
-   "year": 2025,
-   "runtime": 149,
-   "directors": [
-    "Josh Safdie"
-   ],
-   "genres": [
-    "Drama",
-    "Sports"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Russian"
-   ],
-   "categories": [
-    "Drama"
-   ],
-   "imdbId": "tt32916440",
-   "imdbConfidence": "high",
-   "tmdbId": 1317288,
    "versions": 1
   },
   {
@@ -9132,39 +9515,6 @@
    "versions": 1
   },
   {
-   "sourceId": "e55b4857-d60a-4302-a07f-8046aa0e8d7c",
-   "title": "Mercy",
-   "year": 2026,
-   "runtime": 100,
-   "directors": [
-    "Timur Bekmambetov"
-   ],
-   "genres": [
-    "Thriller",
-    "Action",
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "Spanish",
-    "French",
-    "German",
-    "Italian",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Thriller"
-   ],
-   "imdbId": "tt31050594",
-   "imdbConfidence": "high",
-   "tmdbId": 1236153,
-   "versions": 1
-  },
-  {
    "sourceId": "49cb8f2e-a5fe-4617-8e87-6fb0080bd55b",
    "title": "Metro.... In Dino",
    "year": 2025,
@@ -9211,7 +9561,7 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
+    "BA Highlights",
     "Drama",
     "Hollywood Arrivals"
    ],
@@ -9402,6 +9752,39 @@
    "versions": 1
   },
   {
+   "sourceId": "663dbe62-2681-4e17-94ba-f64693af8799",
+   "title": "Minions & Monsters",
+   "year": 2026,
+   "runtime": 90,
+   "directors": [
+    "Pierre Coffin"
+   ],
+   "genres": [
+    "Family",
+    "Animation"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "German",
+    "Italian",
+    "Spanish"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Hollywood Arrivals",
+    "Kids",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt32890033",
+   "imdbConfidence": "high",
+   "tmdbId": 1315772,
+   "versions": 1
+  },
+  {
    "sourceId": "28e4b7c1-0618-4f6d-a9f5-8e9a04c91118",
    "title": "Minions: The Rise of Gru",
    "year": 2022,
@@ -9462,6 +9845,40 @@
    "versions": 1
   },
   {
+   "sourceId": "e0156e37-05f1-4383-bfad-302d4342938e",
+   "title": "Moana",
+   "year": 2026,
+   "runtime": 115,
+   "directors": [
+    "Thomas Kail"
+   ],
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "German",
+    "Italian",
+    "Japanese"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Comedy",
+    "Hollywood Arrivals",
+    "Kids",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt27419466",
+   "imdbConfidence": "high",
+   "tmdbId": 1108427,
+   "versions": 1
+  },
+  {
    "sourceId": "ee22bd3d-ebf0-435d-aea6-954c11ff4c13",
    "title": "Moana",
    "year": 2016,
@@ -9519,66 +9936,6 @@
    "versions": 1
   },
   {
-   "sourceId": "84271092-5b45-4529-af53-3dd2e5a0972d",
-   "title": "Monkey Man",
-   "year": 2024,
-   "runtime": 121,
-   "directors": [
-    "Dev Patel"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Japanese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt9214772",
-   "imdbConfidence": "high",
-   "tmdbId": 560016,
-   "versions": 1
-  },
-  {
-   "sourceId": "6fa3f01c-9d8b-4a92-9832-95f407296310",
-   "title": "Monsters Vs. Aliens",
-   "year": 2009,
-   "runtime": 94,
-   "directors": [
-    "Rob Letterman",
-    "Conrad Vernon"
-   ],
-   "genres": [
-    "Family",
-    "Animation",
-    "SciFi"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Japanese",
-    "Russian"
-   ],
-   "categories": [
-    "Kids"
-   ],
-   "imdbId": "tt0892782",
-   "imdbConfidence": "high",
-   "tmdbId": 15512,
-   "versions": 1
-  },
-  {
    "sourceId": "8562f6ac-04a3-4a36-b4fc-3474f8510a70",
    "title": "Moonlight",
    "year": 2016,
@@ -9602,7 +9959,6 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
     "Drama"
    ],
@@ -9660,7 +10016,8 @@
     "Japanese"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt0293429",
    "imdbConfidence": "medium",
@@ -9692,7 +10049,8 @@
     "Russian"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt0113855",
    "imdbConfidence": "medium",
@@ -9724,6 +10082,7 @@
    ],
    "categories": [
     "Action",
+    "Gaming Worlds",
     "Hollywood Arrivals"
    ],
    "imdbId": "tt17490712",
@@ -9751,7 +10110,8 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt22698070",
    "imdbConfidence": "high",
@@ -9776,7 +10136,8 @@
     "English"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt21477618",
    "imdbConfidence": "high",
@@ -9897,61 +10258,6 @@
    "imdbId": "tt0107614",
    "imdbConfidence": "high",
    "tmdbId": 788,
-   "versions": 1
-  },
-  {
-   "sourceId": "378999f2-9d89-487c-88e5-74f3bf2e7c82",
-   "title": "Mrs. Harris Goes To Paris",
-   "year": 2022,
-   "runtime": 115,
-   "directors": [
-    "Anthony Fabian"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "G",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Japanese",
-    "Latin American Spanish",
-    "Spanish"
-   ],
-   "categories": [
-    "Comedy"
-   ],
-   "imdbId": "tt5151570",
-   "imdbConfidence": "high",
-   "tmdbId": 754609,
-   "versions": 1
-  },
-  {
-   "sourceId": "42d83576-9603-4a3e-9185-34a76cc413bc",
-   "title": "My Daughter Is a Zombie",
-   "year": 2025,
-   "runtime": 114,
-   "directors": [
-    "Pil Gam-sung"
-   ],
-   "genres": [
-    "Thriller",
-    "Comedy"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "Korean"
-   ],
-   "categories": [
-    "Asian Cinema",
-    "Comedy",
-    "Halloween Hits"
-   ],
-   "imdbId": "tt36553678",
-   "imdbConfidence": "high",
-   "tmdbId": 1306816,
    "versions": 1
   },
   {
@@ -10153,6 +10459,36 @@
    "versions": 1
   },
   {
+   "sourceId": "5fc02547-53e0-4f24-b0d4-9839f8433812",
+   "title": "Need for Speed",
+   "year": 2014,
+   "runtime": 130,
+   "directors": [
+    "Scott Waugh"
+   ],
+   "genres": [
+    "Action"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese",
+    "cfr",
+    "Russian",
+    "Thai"
+   ],
+   "categories": [
+    "Action",
+    "Gaming Worlds"
+   ],
+   "imdbId": "tt2369135",
+   "imdbConfidence": "high",
+   "tmdbId": 136797,
+   "versions": 1
+  },
+  {
    "sourceId": "ff144522-bd74-4b8e-803e-0d31afdce739",
    "title": "Next Goal Wins",
    "year": 2023,
@@ -10289,35 +10625,6 @@
    "versions": 1
   },
   {
-   "sourceId": "d975313e-247a-4e7c-be55-2b3223fd5b84",
-   "title": "Nocturnal Animals",
-   "year": 2016,
-   "runtime": 116,
-   "directors": [
-    "Tom Ford"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Brazilian Portuguese",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish"
-   ],
-   "categories": [
-    "Thriller"
-   ],
-   "imdbId": "tt4550098",
-   "imdbConfidence": "high",
-   "tmdbId": 340666,
-   "versions": 1
-  },
-  {
    "sourceId": "5fa82731-12a3-44c0-b5ec-407be03a0f4d",
    "title": "Nomadland",
    "year": 2021,
@@ -10399,7 +10706,6 @@
     "Turkish"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt5040012",
@@ -10518,7 +10824,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "Halloween Hits",
     "Hollywood Arrivals",
     "Thriller"
    ],
@@ -10603,33 +10908,6 @@
    "imdbId": "tt37764737",
    "imdbConfidence": "high",
    "tmdbId": 1264805,
-   "versions": 1
-  },
-  {
-   "sourceId": "235796f1-4da3-444a-8ea6-65c6dd96e2b9",
-   "title": "One Life",
-   "year": 2023,
-   "runtime": 109,
-   "directors": [
-    "James Hawes"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Spanish",
-    "Latin American Spanish"
-   ],
-   "categories": [
-    "Drama"
-   ],
-   "imdbId": "tt13097932",
-   "imdbConfidence": "high",
-   "tmdbId": 760774,
    "versions": 1
   },
   {
@@ -10751,59 +11029,6 @@
    "versions": 1
   },
   {
-   "sourceId": "be181835-e43a-4da2-a58e-555abc5d95c4",
-   "title": "Paddington",
-   "year": 2014,
-   "runtime": 91,
-   "directors": [
-    "Paul King"
-   ],
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Family"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Best of British",
-    "Kids"
-   ],
-   "imdbId": "tt1109624",
-   "imdbConfidence": "high",
-   "tmdbId": 116149,
-   "versions": 1
-  },
-  {
-   "sourceId": "c9ec30e1-35e0-42d5-b08f-2a45c45de11f",
-   "title": "Paddington 2",
-   "year": 2018,
-   "runtime": 99,
-   "directors": [
-    "Paul King"
-   ],
-   "genres": [
-    "Fantasy",
-    "Adventure",
-    "Comedy",
-    "Family"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Best of British",
-    "Kids"
-   ],
-   "imdbId": "tt4468740",
-   "imdbConfidence": "medium",
-   "tmdbId": 346648,
-   "versions": 1
-  },
-  {
    "sourceId": "b1385b82-0027-4529-ac06-c3b7c2e63757",
    "title": "Paddington in Peru",
    "year": 2025,
@@ -10893,6 +11118,30 @@
    "versions": 1
   },
   {
+   "sourceId": "e99ca233-78a6-4153-87ec-7825036cc72c",
+   "title": "Param Sundari",
+   "year": 2025,
+   "runtime": 135,
+   "directors": [
+    "Tushar Jalota"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Hindi"
+   ],
+   "categories": [
+    "Indian Cinema",
+    "Romance"
+   ],
+   "imdbId": "tt33996113",
+   "imdbConfidence": "high",
+   "tmdbId": 1226354,
+   "versions": 1
+  },
+  {
    "sourceId": "77992fd0-fd0a-4435-8100-04329c500de2",
    "title": "Passenger",
    "year": 2026,
@@ -10912,7 +11161,6 @@
     "Spanish"
    ],
    "categories": [
-    "Halloween Hits",
     "Hollywood Arrivals",
     "Thriller"
    ],
@@ -10952,6 +11200,32 @@
    "imdbId": "tt1355644",
    "imdbConfidence": "high",
    "tmdbId": 274870,
+   "versions": 1
+  },
+  {
+   "sourceId": "c945a221-7f2f-4193-806f-3a4f19bfcd28",
+   "title": "Pathaan",
+   "year": 2023,
+   "runtime": 138,
+   "directors": [
+    "Siddharth Anand"
+   ],
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Hindi"
+   ],
+   "categories": [
+    "Action",
+    "BA Highlights",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt12844910",
+   "imdbConfidence": "high",
+   "tmdbId": 864692,
    "versions": 1
   },
   {
@@ -11137,6 +11411,35 @@
    "versions": 1
   },
   {
+   "sourceId": "cc8dc7fb-e5a3-45ad-b19a-2cfc5f360e3b",
+   "title": "Planes, Trains and Automobiles",
+   "year": 1987,
+   "runtime": 92,
+   "directors": [
+    "John Hughes"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt0093748",
+   "imdbConfidence": "high",
+   "tmdbId": 2609,
+   "versions": 1
+  },
+  {
    "sourceId": "7829f017-abab-45b9-9e64-95feeb055459",
    "title": "Pokémon: Detective Pikachu",
    "year": 2019,
@@ -11163,6 +11466,7 @@
     "Korean"
    ],
    "categories": [
+    "Gaming Worlds",
     "Kids"
    ],
    "imdbId": "tt5884052",
@@ -11219,10 +11523,8 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "BA Highlights",
     "Comedy",
-    "Hollywood Arrivals",
-    "Top 10 Movies"
+    "Hollywood Arrivals"
    ],
    "imdbId": "tt32267691",
    "imdbConfidence": "high",
@@ -11253,7 +11555,6 @@
     "Russian"
    ],
    "categories": [
-    "Halloween Hits",
     "Romance"
    ],
    "imdbId": "tt0120791",
@@ -11277,7 +11578,6 @@
     "English"
    ],
    "categories": [
-    "BA Highlights",
     "Best of British",
     "Hollywood Arrivals",
     "Thriller"
@@ -11285,31 +11585,6 @@
    "imdbId": "tt32547691",
    "imdbConfidence": "high",
    "tmdbId": 1318413,
-   "versions": 1
-  },
-  {
-   "sourceId": "aee30cf3-8ad6-4fc4-bc4f-e57d6a4ec178",
-   "title": "Pretty Crazy",
-   "year": 2025,
-   "runtime": 113,
-   "directors": [
-    "Lee Sang-geun"
-   ],
-   "genres": [
-    "Romance",
-    "Comedy"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "Korean"
-   ],
-   "categories": [
-    "Asian Cinema",
-    "Comedy"
-   ],
-   "imdbId": "tt35382678",
-   "imdbConfidence": "high",
-   "tmdbId": 873797,
    "versions": 1
   },
   {
@@ -11373,32 +11648,6 @@
    "versions": 1
   },
   {
-   "sourceId": "781e875e-cf1b-4b67-a12d-8e683160c9aa",
-   "title": "Priscilla",
-   "year": 2023,
-   "runtime": 113,
-   "directors": [
-    "Sofia Coppola"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Latin American Spanish"
-   ],
-   "categories": [
-    "Drama"
-   ],
-   "imdbId": "tt22041854",
-   "imdbConfidence": "high",
-   "tmdbId": 1020006,
-   "versions": 1
-  },
-  {
    "sourceId": "a154cc24-9546-471e-8f9b-ab461029e6d3",
    "title": "Project Hail Mary",
    "year": 2026,
@@ -11425,12 +11674,39 @@
     "Hindi"
    ],
    "categories": [
+    "BA Highlights",
     "Comedy",
     "Hollywood Arrivals"
    ],
    "imdbId": "tt12042730",
    "imdbConfidence": "high",
    "tmdbId": 687163,
+   "versions": 1
+  },
+  {
+   "sourceId": "236cd08a-0b8c-4462-8ca1-b518afc9c006",
+   "title": "Project Y",
+   "year": 2026,
+   "runtime": 108,
+   "directors": [
+    "Lee Hwan"
+   ],
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "Korean"
+   ],
+   "categories": [
+    "Action",
+    "Asian Cinema",
+    "BA Highlights"
+   ],
+   "imdbId": "tt37658798",
+   "imdbConfidence": "high",
+   "tmdbId": 1401542,
    "versions": 1
   },
   {
@@ -11627,7 +11903,8 @@
     "Russian"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt2231461",
    "imdbConfidence": "high",
@@ -11684,7 +11961,8 @@
     "Russian"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt1677720",
    "imdbConfidence": "high",
@@ -11722,28 +12000,36 @@
    "versions": 1
   },
   {
-   "sourceId": "0e99c5a5-9792-4a7f-a556-488773a0f76c",
-   "title": "Rear Window",
-   "year": 1954,
-   "runtime": 113,
+   "sourceId": "c826fe37-223c-4e6a-868e-af99842d4e7c",
+   "title": "Red One",
+   "year": 2024,
+   "runtime": 123,
    "directors": [
-    "Alfred Hitchcock"
+    "Jake Kasdan"
    ],
    "genres": [
-    "Drama"
+    "Comedy",
+    "Action",
+    "Adventure"
    ],
-   "rating": "PG",
+   "rating": "PG13",
    "languages": [
     "English",
-    "French"
+    "French",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "German",
+    "Italian",
+    "Japanese"
    ],
    "categories": [
-    "Critically Acclaimed",
-    "Thriller"
+    "BA Highlights",
+    "Comedy",
+    "Festive Season"
    ],
-   "imdbId": "tt0047396",
+   "imdbId": "tt14948432",
    "imdbConfidence": "high",
-   "tmdbId": 567,
+   "tmdbId": 845781,
    "versions": 1
   },
   {
@@ -11769,6 +12055,7 @@
     "Russian"
    ],
    "categories": [
+    "BA Highlights",
     "Hollywood Arrivals",
     "Romance"
    ],
@@ -11834,12 +12121,42 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Comedy"
    ],
    "imdbId": "tt1408253",
    "imdbConfidence": "high",
    "tmdbId": 168530,
+   "versions": 1
+  },
+  {
+   "sourceId": "c55391c0-3fe1-42c2-853c-30f271d2840b",
+   "title": "Rise of the Guardians",
+   "year": 2012,
+   "runtime": 97,
+   "directors": [
+    "Peter Ramsey"
+   ],
+   "genres": [
+    "Family",
+    "Adventure",
+    "Animation"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Festive Season",
+    "Kids"
+   ],
+   "imdbId": "tt1446192",
+   "imdbConfidence": "high",
+   "tmdbId": 81188,
    "versions": 1
   },
   {
@@ -11952,6 +12269,31 @@
    "versions": 1
   },
   {
+   "sourceId": "ce8c89cc-0caf-4ebc-9153-a2d8d39c71de",
+   "title": "Saali Mohabbat",
+   "year": 2025,
+   "runtime": 105,
+   "directors": [
+    "Tisca Chopra"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Hindi"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Indian Cinema",
+    "Thriller"
+   ],
+   "imdbId": "tt23988936",
+   "imdbConfidence": "high",
+   "tmdbId": null,
+   "versions": 1
+  },
+  {
    "sourceId": "af8c1e95-75c3-44d6-9217-ff6b3f0d96de",
    "title": "Saipan",
    "year": 2026,
@@ -12025,12 +12367,37 @@
     "Thai"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt10245072",
    "imdbConfidence": "high",
    "tmdbId": 748230,
+   "versions": 1
+  },
+  {
+   "sourceId": "62028aed-5162-4696-8d9d-0ea9b4c62063",
+   "title": "Sarvam Maya",
+   "year": 2025,
+   "runtime": 141,
+   "directors": [
+    "Akhil Sathyan"
+   ],
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+   ],
+   "rating": "NotRated",
+   "languages": [
+    "Malayalam"
+   ],
+   "categories": [
+    "Comedy",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt32362695",
+   "imdbConfidence": "high",
+   "tmdbId": 1473354,
    "versions": 1
   },
   {
@@ -12104,7 +12471,6 @@
    ],
    "categories": [
     "Comedy",
-    "Halloween Hits",
     "Hollywood Arrivals"
    ],
    "imdbId": "tt32093575",
@@ -12196,42 +12562,11 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt27047903",
    "imdbConfidence": "high",
    "tmdbId": 1159559,
-   "versions": 1
-  },
-  {
-   "sourceId": "e972a42d-9316-4e43-b513-f0bc4585a152",
-   "title": "See How They Run",
-   "year": 2022,
-   "runtime": 98,
-   "directors": [
-    "Tom George"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Best of British",
-    "Comedy"
-   ],
-   "imdbId": "tt13640696",
-   "imdbConfidence": "high",
-   "tmdbId": 766475,
    "versions": 1
   },
   {
@@ -12255,38 +12590,11 @@
     "Korean"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt1020072",
    "imdbConfidence": "high",
    "tmdbId": 273895,
-   "versions": 1
-  },
-  {
-   "sourceId": "16385592-258e-414b-a755-0332ed633e35",
-   "title": "Sentimental Value",
-   "year": 2025,
-   "runtime": 133,
-   "directors": [
-    "Joachim Trier"
-   ],
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "rating": "R",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Critically Acclaimed",
-    "Drama",
-    "European Cinema"
-   ],
-   "imdbId": "tt27714581",
-   "imdbConfidence": "high",
-   "tmdbId": 1124566,
    "versions": 1
   },
   {
@@ -12384,8 +12692,7 @@
    ],
    "categories": [
     "Best of British",
-    "Comedy",
-    "Halloween Hits"
+    "Comedy"
    ],
    "imdbId": "tt0365748",
    "imdbConfidence": "high",
@@ -12591,9 +12898,7 @@
     "Thai"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt31193180",
@@ -12729,7 +13034,6 @@
     "Japanese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt15474916",
@@ -12758,37 +13062,11 @@
     "Japanese"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt29268110",
    "imdbConfidence": "high",
    "tmdbId": 1100782,
-   "versions": 1
-  },
-  {
-   "sourceId": "ed78e120-9afc-4892-a656-c68d456652db",
-   "title": "Solo Mio",
-   "year": 2026,
-   "runtime": 110,
-   "directors": [
-    "Charles Kinnane",
-    "Daniel Kinnane"
-   ],
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Romance"
-   ],
-   "imdbId": "tt32306991",
-   "imdbConfidence": "high",
-   "tmdbId": 1291335,
    "versions": 1
   },
   {
@@ -12814,6 +13092,7 @@
     "Korean"
    ],
    "categories": [
+    "Gaming Worlds",
     "Kids"
    ],
    "imdbId": "tt3794354",
@@ -12843,6 +13122,7 @@
     "Thai"
    ],
    "categories": [
+    "Gaming Worlds",
     "Kids"
    ],
    "imdbId": "tt12412888",
@@ -12875,36 +13155,12 @@
     "Korean"
    ],
    "categories": [
+    "Gaming Worlds",
     "Kids"
    ],
    "imdbId": "tt18259086",
    "imdbConfidence": "high",
    "tmdbId": 939243,
-   "versions": 1
-  },
-  {
-   "sourceId": "e56c4427-0e3f-4302-91c8-74defc2623a9",
-   "title": "Sons of the Neon Night",
-   "year": 2025,
-   "runtime": 125,
-   "directors": [
-    "Juno Mak"
-   ],
-   "genres": [
-    "Action",
-    "Crime"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "Chinese"
-   ],
-   "categories": [
-    "Action",
-    "Asian Cinema"
-   ],
-   "imdbId": "tt4968738",
-   "imdbConfidence": "high",
-   "tmdbId": 478798,
    "versions": 1
   },
   {
@@ -12931,7 +13187,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
     "Kids"
    ],
@@ -12963,7 +13218,6 @@
    ],
    "categories": [
     "Best of British",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt27534307",
@@ -13068,6 +13322,42 @@
    "imdbId": "tt0413300",
    "imdbConfidence": "high",
    "tmdbId": 559,
+   "versions": 1
+  },
+  {
+   "sourceId": "994d2467-bd7a-48f5-bca6-7652db4b683c",
+   "title": "Spider-Man: Brand New Day",
+   "year": 2026,
+   "runtime": 144,
+   "directors": [
+    "Destin Daniel Cretton"
+   ],
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "SciFi"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "Brazilian Portuguese",
+    "German",
+    "Spanish",
+    "Latin American Spanish"
+   ],
+   "categories": [
+    "Action",
+    "BA Highlights",
+    "Featured",
+    "Hollywood Arrivals",
+    "Top 10 Movies"
+   ],
+   "imdbId": "tt22084616",
+   "imdbConfidence": "high",
+   "tmdbId": 969681,
    "versions": 1
   },
   {
@@ -13253,8 +13543,7 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Comedy",
-    "Halloween Hits"
+    "Comedy"
    ],
    "imdbId": "tt5774062",
    "imdbConfidence": "high",
@@ -13478,8 +13767,7 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Action",
-    "Celebrating Black Cinema"
+    "Action"
    ],
    "imdbId": "tt2488496",
    "imdbConfidence": "high",
@@ -13510,8 +13798,7 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Action",
-    "Celebrating Black Cinema"
+    "Action"
    ],
    "imdbId": "tt2527336",
    "imdbConfidence": "high",
@@ -13574,12 +13861,42 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "Action",
-    "Celebrating Black Cinema"
+    "Action"
    ],
    "imdbId": "tt2527338",
    "imdbConfidence": "high",
    "tmdbId": 181812,
+   "versions": 1
+  },
+  {
+   "sourceId": "e3d731b4-02a6-4cdc-8c00-bc9458c992ef",
+   "title": "Steve Jobs",
+   "year": 2015,
+   "runtime": 122,
+   "directors": [
+    "Danny Boyle"
+   ],
+   "genres": [
+    "Biography"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "Critically Acclaimed",
+    "Drama"
+   ],
+   "imdbId": "tt2080374",
+   "imdbConfidence": "high",
+   "tmdbId": 321697,
    "versions": 1
   },
   {
@@ -13662,8 +13979,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "BA Highlights",
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
     "Drama"
    ],
@@ -13720,8 +14035,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "Celebrating Black Cinema",
-    "Halloween Hits",
     "Hollywood Arrivals",
     "Thriller"
    ],
@@ -13870,8 +14183,7 @@
    ],
    "categories": [
     "Action",
-    "Hollywood Arrivals",
-    "Top 10 Movies"
+    "Hollywood Arrivals"
    ],
    "imdbId": "tt8814476",
    "imdbConfidence": "high",
@@ -13906,6 +14218,36 @@
    "imdbId": "tt5950044",
    "imdbConfidence": "high",
    "tmdbId": 1061474,
+   "versions": 1
+  },
+  {
+   "sourceId": "9c9ee5c7-0750-406e-bcce-f927d818356b",
+   "title": "Surviving Christmas",
+   "year": 2004,
+   "runtime": 92,
+   "directors": [
+    "Mike Mitchell"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt0252028",
+   "imdbConfidence": "high",
+   "tmdbId": 15566,
    "versions": 1
   },
   {
@@ -14113,12 +14455,37 @@
    ],
    "categories": [
     "Action",
-    "Best of British",
-    "Celebrating Black Cinema"
+    "Best of British"
    ],
    "imdbId": "tt6723592",
    "imdbConfidence": "high",
    "tmdbId": 577922,
+   "versions": 1
+  },
+  {
+   "sourceId": "70667606-3b41-4aeb-8b9a-7991683564ed",
+   "title": "Thalaivar Thambi Thalaimaiyil",
+   "year": 2026,
+   "runtime": 108,
+   "directors": [
+    "Nithish Sahadev"
+   ],
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "Tamil"
+   ],
+   "categories": [
+    "Action",
+    "Indian Cinema"
+   ],
+   "imdbId": "tt36926733",
+   "imdbConfidence": "high",
+   "tmdbId": 869140,
    "versions": 1
   },
   {
@@ -14144,6 +14511,33 @@
    "imdbId": "tt34442437",
    "imdbConfidence": "high",
    "tmdbId": 1507044,
+   "versions": 1
+  },
+  {
+   "sourceId": "ec6eaaf1-807f-4c45-bb5c-e53cee129eea",
+   "title": "Thamma",
+   "year": 2025,
+   "runtime": 147,
+   "directors": [
+    "Aditya Sarpotdar"
+   ],
+   "genres": [
+    "Horror",
+    "Comedy",
+    "Thriller"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "Hindi"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Indian Cinema",
+    "Thriller"
+   ],
+   "imdbId": "tt28102562",
+   "imdbConfidence": "high",
+   "tmdbId": 1196364,
    "versions": 1
   },
   {
@@ -14188,10 +14582,8 @@
     "English"
    ],
    "categories": [
-    "BA Highlights",
     "Drama",
-    "Hollywood Arrivals",
-    "Top 10 Movies"
+    "Hollywood Arrivals"
    ],
    "imdbId": "tt39150120",
    "imdbConfidence": "high",
@@ -14365,61 +14757,35 @@
    "versions": 1
   },
   {
-   "sourceId": "1cad06d7-415a-46a4-92d3-40a2c1482fe2",
-   "title": "The Bad Guys 2",
-   "year": 2025,
-   "runtime": 104,
+   "sourceId": "13f86695-8f49-4aee-a93c-9aaa0f6e10a2",
+   "title": "The Angry Birds Movie",
+   "year": 2016,
+   "runtime": 97,
    "directors": [
-    "Pierre Perifel"
+    "Clay Kaytis",
+    "Fergal Reilly"
    ],
    "genres": [
-    "Family"
+    "Animation"
    ],
    "rating": "PG",
    "languages": [
     "English",
     "French",
     "German",
+    "Spanish",
     "Italian",
     "Latin American Spanish",
-    "Spanish",
-    "Thai"
+    "Brazilian Portuguese",
+    "Japanese"
    ],
    "categories": [
+    "Gaming Worlds",
     "Kids"
    ],
-   "imdbId": "tt30017619",
+   "imdbId": "tt1985949",
    "imdbConfidence": "high",
-   "tmdbId": 1175942,
-   "versions": 1
-  },
-  {
-   "sourceId": "961d0cd9-a18a-49be-b720-5150d5140216",
-   "title": "The Banshees of Inisherin",
-   "year": 2022,
-   "runtime": 114,
-   "directors": [
-    "Martin McDonagh"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Comedy"
-   ],
-   "imdbId": "tt11813216",
-   "imdbConfidence": "high",
-   "tmdbId": 674324,
+   "tmdbId": 153518,
    "versions": 1
   },
   {
@@ -14532,7 +14898,6 @@
     "English"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt1082807",
@@ -14601,6 +14966,38 @@
    "versions": 1
   },
   {
+   "sourceId": "08c437da-f57d-4206-94b3-1ebf773d5f4a",
+   "title": "The Blind Side",
+   "year": 2009,
+   "runtime": 128,
+   "directors": [
+    "John Lee Hancock"
+   ],
+   "genres": [
+    "Drama",
+    "Biography",
+    "Sports"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Critically Acclaimed",
+    "Drama"
+   ],
+   "imdbId": "tt0878804",
+   "imdbConfidence": "high",
+   "tmdbId": 22881,
+   "versions": 1
+  },
+  {
    "sourceId": "8ff38497-0c49-498b-bb25-3d5cbdca75e5",
    "title": "The Boss Baby",
    "year": 2017,
@@ -14630,35 +15027,6 @@
    "imdbId": "tt3874544",
    "imdbConfidence": "high",
    "tmdbId": 295693,
-   "versions": 1
-  },
-  {
-   "sourceId": "19598e40-ec08-4401-af2b-fcbb5989bf8a",
-   "title": "The Boss Baby: Family Business",
-   "year": 2021,
-   "runtime": 105,
-   "directors": [
-    "Tom McGrath"
-   ],
-   "genres": [
-    "Animation"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Japanese"
-   ],
-   "categories": [
-    "Kids"
-   ],
-   "imdbId": "tt6932874",
-   "imdbConfidence": "high",
-   "tmdbId": 459151,
    "versions": 1
   },
   {
@@ -14712,7 +15080,6 @@
     "Russian"
    ],
    "categories": [
-    "Halloween Hits",
     "Romance"
    ],
    "imdbId": "tt30851137",
@@ -14752,67 +15119,6 @@
    "versions": 1
   },
   {
-   "sourceId": "108d242a-fb17-47c8-9b5c-18297550f571",
-   "title": "The Conjuring",
-   "year": 2013,
-   "runtime": 112,
-   "directors": [
-    "James Wan"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt1457767",
-   "imdbConfidence": "high",
-   "tmdbId": 138843,
-   "versions": 1
-  },
-  {
-   "sourceId": "d04cbd20-d9a1-4359-918b-5ca5bdcafc45",
-   "title": "The Conjuring 2",
-   "year": 2016,
-   "runtime": 134,
-   "directors": [
-    "James Wan"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt3065204",
-   "imdbConfidence": "high",
-   "tmdbId": 259693,
-   "versions": 1
-  },
-  {
    "sourceId": "90ce1bb3-bae8-4639-bd83-e9e5a6b334e2",
    "title": "The Conjuring: Last Rites",
    "year": 2025,
@@ -14834,43 +15140,11 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "BA Highlights",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt22898462",
    "imdbConfidence": "high",
    "tmdbId": 1038392,
-   "versions": 1
-  },
-  {
-   "sourceId": "8e26e575-4fe7-4621-acf3-1a3af804f3b2",
-   "title": "The Conjuring: The Devil Made Me Do It",
-   "year": 2021,
-   "runtime": 112,
-   "directors": [
-    "Michael Chaves"
-   ],
-   "genres": [
-    "Drama"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Halloween Hits",
-    "Thriller"
-   ],
-   "imdbId": "tt7069210",
-   "imdbConfidence": "high",
-   "tmdbId": 423108,
    "versions": 1
   },
   {
@@ -14983,11 +15257,9 @@
     "English"
    ],
    "categories": [
-    "BA Highlights",
     "Best of British",
     "Drama",
-    "Hollywood Arrivals",
-    "Top 10 Movies"
+    "Hollywood Arrivals"
    ],
    "imdbId": "tt32273171",
    "imdbConfidence": "high",
@@ -15024,38 +15296,6 @@
    "imdbId": "tt0458352",
    "imdbConfidence": "high",
    "tmdbId": 350,
-   "versions": 1
-  },
-  {
-   "sourceId": "97bd846a-03e0-45b5-be04-cb1846c5b9eb",
-   "title": "The Devil Wears Prada 2",
-   "year": 2026,
-   "runtime": 119,
-   "directors": [
-    "David Frankel"
-   ],
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "rating": "PG13",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Brazilian Portuguese",
-    "Spanish",
-    "Japanese",
-    "Russian"
-   ],
-   "categories": [
-    "Comedy",
-    "Hollywood Arrivals"
-   ],
-   "imdbId": "tt33612209",
-   "imdbConfidence": "high",
-   "tmdbId": 1314481,
    "versions": 1
   },
   {
@@ -15191,7 +15431,6 @@
     "Korean"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt0469903",
@@ -15319,7 +15558,6 @@
    ],
    "categories": [
     "Critically Acclaimed",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt2118624",
@@ -15375,35 +15613,6 @@
    "versions": 1
   },
   {
-   "sourceId": "653ebff9-c843-4a50-9ae7-3a43c7686af7",
-   "title": "The Gentlemen",
-   "year": 2020,
-   "runtime": 113,
-   "directors": [
-    "Guy Ritchie"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Spanish"
-   ],
-   "categories": [
-    "Action",
-    "Best of British"
-   ],
-   "imdbId": "tt8367814",
-   "imdbConfidence": "medium",
-   "tmdbId": 522627,
-   "versions": 1
-  },
-  {
    "sourceId": "483c7f4e-f250-412a-9262-8ab29c8d75d9",
    "title": "The Girl with All the Gifts",
    "year": 2016,
@@ -15421,44 +15630,11 @@
    ],
    "categories": [
     "Best of British",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt4547056",
    "imdbConfidence": "high",
    "tmdbId": 375366,
-   "versions": 1
-  },
-  {
-   "sourceId": "8adafafe-9ccc-473e-acc1-753306f3711e",
-   "title": "The Girl with the Dragon Tattoo",
-   "year": 2011,
-   "runtime": 158,
-   "directors": [
-    "David Fincher"
-   ],
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Russian"
-   ],
-   "categories": [
-    "Thriller"
-   ],
-   "imdbId": "tt1568346",
-   "imdbConfidence": "high",
-   "tmdbId": 65754,
    "versions": 1
   },
   {
@@ -15632,7 +15808,6 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Drama"
    ],
    "imdbId": "tt9308382",
@@ -15694,7 +15869,8 @@
     "Japanese"
    ],
    "categories": [
-    "Drama"
+    "Drama",
+    "Festive Season"
    ],
    "imdbId": "tt14849194",
    "imdbConfidence": "high",
@@ -15702,15 +15878,16 @@
    "versions": 1
   },
   {
-   "sourceId": "ee2bbdd3-d278-49d3-b71b-3108c02ad0e0",
+   "sourceId": "89115a95-17a9-4d3b-8167-abe6dff17bdd",
    "title": "The Holiday",
    "year": 2006,
-   "runtime": 136,
+   "runtime": 138,
    "directors": [
     "Nancy Meyers"
    ],
    "genres": [
-    "Comedy"
+    "Comedy",
+    "Romance"
    ],
    "rating": "PG13",
    "languages": [
@@ -15719,9 +15896,12 @@
     "German",
     "Italian",
     "Spanish",
-    "Latin American Spanish"
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
    ],
    "categories": [
+    "Festive Season",
     "Romance"
    ],
    "imdbId": "tt0457939",
@@ -15755,6 +15935,35 @@
    "imdbId": "tt27543632",
    "imdbConfidence": "high",
    "tmdbId": 1368166,
+   "versions": 1
+  },
+  {
+   "sourceId": "63e0cb12-28ee-4563-a06e-d0f54a5ce8da",
+   "title": "The Hunt",
+   "year": 2020,
+   "runtime": 90,
+   "directors": [
+    "Craig Zobel"
+   ],
+   "genres": [
+    "Thriller"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Japanese"
+   ],
+   "categories": [
+    "Thriller"
+   ],
+   "imdbId": "tt8244784",
+   "imdbConfidence": "high",
+   "tmdbId": 514847,
    "versions": 1
   },
   {
@@ -15849,35 +16058,33 @@
    "versions": 1
   },
   {
-   "sourceId": "ebe2e608-943b-43dd-954b-46f59d159371",
-   "title": "The Invisible man",
-   "year": 2020,
-   "runtime": 124,
+   "sourceId": "0b61a35f-1e40-469a-b2d0-3b93511c13cf",
+   "title": "The Invite",
+   "year": 2026,
+   "runtime": 107,
    "directors": [
-    "Leigh Whannell"
+    "Olivia Wilde"
    ],
    "genres": [
-    "Horror",
-    "Thriller"
+    "Comedy"
    ],
    "rating": "R",
    "languages": [
     "English",
-    "French",
     "German",
     "Spanish",
-    "Italian",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
+    "Latin American Spanish"
    ],
    "categories": [
+    "BA Highlights",
+    "Comedy",
     "Critically Acclaimed",
-    "Halloween Hits",
-    "Thriller"
+    "Hollywood Arrivals",
+    "Top 10 Movies"
    ],
-   "imdbId": "tt1051906",
+   "imdbId": "tt14173636",
    "imdbConfidence": "high",
-   "tmdbId": 570670,
+   "tmdbId": 950028,
    "versions": 1
   },
   {
@@ -16113,7 +16320,8 @@
     "English"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt0087597",
    "imdbConfidence": "high",
@@ -16393,35 +16601,6 @@
    "versions": 1
   },
   {
-   "sourceId": "6ce6f458-5a7e-4ab6-80c9-1aa732997e0a",
-   "title": "The Lost World: Jurassic Park",
-   "year": 1997,
-   "runtime": 129,
-   "directors": [
-    "Steven Spielberg"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt0119567",
-   "imdbConfidence": "high",
-   "tmdbId": 330,
-   "versions": 1
-  },
-  {
    "sourceId": "23d6cb46-7dfb-4195-b36b-86718b6ce277",
    "title": "The Magic Faraway Tree",
    "year": 2026,
@@ -16442,8 +16621,7 @@
    "categories": [
     "Best of British",
     "Drama",
-    "Hollywood Arrivals",
-    "Top 10 Movies"
+    "Hollywood Arrivals"
    ],
    "imdbId": "tt7734244",
    "imdbConfidence": "high",
@@ -16507,7 +16685,6 @@
    ],
    "categories": [
     "Action",
-    "BA Highlights",
     "Hollywood Arrivals"
    ],
    "imdbId": "tt30825738",
@@ -16665,8 +16842,7 @@
     "Japanese"
    ],
    "categories": [
-    "Action",
-    "Halloween Hits"
+    "Action"
    ],
    "imdbId": "tt0120616",
    "imdbConfidence": "high",
@@ -16699,8 +16875,7 @@
     "Japanese"
    ],
    "categories": [
-    "Action",
-    "Halloween Hits"
+    "Action"
    ],
    "imdbId": "tt0209163",
    "imdbConfidence": "high",
@@ -16732,8 +16907,7 @@
     "Japanese"
    ],
    "categories": [
-    "Action",
-    "Halloween Hits"
+    "Action"
    ],
    "imdbId": "tt0859163",
    "imdbConfidence": "high",
@@ -16763,64 +16937,6 @@
    "imdbId": "tt5952594",
    "imdbConfidence": "high",
    "tmdbId": 500860,
-   "versions": 1
-  },
-  {
-   "sourceId": "8e6bf21d-f787-4613-a81c-acc7c41d6fc0",
-   "title": "The Naked Gun",
-   "year": 2025,
-   "runtime": 85,
-   "directors": [
-    "Akiva Schaffer"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Japanese"
-   ],
-   "categories": [
-    "Comedy"
-   ],
-   "imdbId": "tt3402138",
-   "imdbConfidence": "high",
-   "tmdbId": 1035259,
-   "versions": 1
-  },
-  {
-   "sourceId": "c5deae92-0289-4256-8805-3f3903eca204",
-   "title": "The Northman",
-   "year": 2022,
-   "runtime": 136,
-   "directors": [
-    "Robert Eggers"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt11138512",
-   "imdbConfidence": "high",
-   "tmdbId": 639933,
    "versions": 1
   },
   {
@@ -16884,34 +17000,6 @@
    "imdbId": "tt14114802",
    "imdbConfidence": "high",
    "tmdbId": 799876,
-   "versions": 1
-  },
-  {
-   "sourceId": "9ca6ee3f-fe3e-4aa5-bc56-451ec9782000",
-   "title": "The Parenting",
-   "year": 2025,
-   "runtime": 94,
-   "directors": [
-    "Craig Johnson"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Spanish",
-    "Latin American Spanish",
-    "Brazilian Portuguese"
-   ],
-   "categories": [
-    "Comedy"
-   ],
-   "imdbId": "tt14041896",
-   "imdbConfidence": "high",
-   "tmdbId": 850920,
    "versions": 1
   },
   {
@@ -16996,12 +17084,47 @@
     "Russian"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Romance"
    ],
    "imdbId": "tt7798646",
    "imdbConfidence": "high",
    "tmdbId": 589049,
+   "versions": 1
+  },
+  {
+   "sourceId": "1fd83b47-821a-4064-aff3-63ef08d5e096",
+   "title": "The Polar Express",
+   "year": 2004,
+   "runtime": 99,
+   "directors": [
+    "Robert Zemeckis"
+   ],
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Musical"
+   ],
+   "rating": "G",
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "Latin American Spanish",
+    "German",
+    "Spanish",
+    "Brazilian Portuguese",
+    "Japanese"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Festive Season",
+    "Kids"
+   ],
+   "imdbId": "tt0338348",
+   "imdbConfidence": "high",
+   "tmdbId": 5255,
    "versions": 1
   },
   {
@@ -17091,7 +17214,6 @@
    ],
    "categories": [
     "Action",
-    "BA Highlights",
     "Critically Acclaimed"
    ],
    "imdbId": "tt1663202",
@@ -17115,8 +17237,7 @@
     "English"
    ],
    "categories": [
-    "Comedy",
-    "Halloween Hits"
+    "Comedy"
    ],
    "imdbId": "tt0073629",
    "imdbConfidence": "high",
@@ -17147,6 +17268,37 @@
    "imdbId": "tt29439114",
    "imdbConfidence": "high",
    "tmdbId": 1088514,
+   "versions": 1
+  },
+  {
+   "sourceId": "aa609bfc-59e6-463e-b679-a2728d273fd8",
+   "title": "The Santa Clause",
+   "year": 1994,
+   "runtime": 97,
+   "directors": [
+    "John Pasquin"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Korean"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt0111070",
+   "imdbConfidence": "high",
+   "tmdbId": 11395,
    "versions": 1
   },
   {
@@ -17242,13 +17394,42 @@
     "BA Highlights",
     "Best of British",
     "Comedy",
-    "Featured",
-    "Hollywood Arrivals",
-    "Top 10 Movies"
+    "Hollywood Arrivals"
    ],
    "imdbId": "tt32565993",
    "imdbConfidence": "high",
    "tmdbId": 1301421,
+   "versions": 1
+  },
+  {
+   "sourceId": "672aacfd-e3cb-4ec8-9201-247a44a00d10",
+   "title": "The SpongeBob Movie: Sponge Out of Water",
+   "year": 2015,
+   "runtime": 92,
+   "directors": [
+    "Paul Tibbitt"
+   ],
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "rating": "PG",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Japanese",
+    "Russian"
+   ],
+   "categories": [
+    "Kids"
+   ],
+   "imdbId": "tt2279373",
+   "imdbConfidence": "high",
+   "tmdbId": 228165,
    "versions": 1
   },
   {
@@ -17298,6 +17479,7 @@
     "Korean"
    ],
    "categories": [
+    "Gaming Worlds",
     "Kids"
    ],
    "imdbId": "tt6718170",
@@ -17332,6 +17514,7 @@
     "Russian"
    ],
    "categories": [
+    "Gaming Worlds",
     "Hollywood Arrivals",
     "Kids"
    ],
@@ -17413,7 +17596,8 @@
     "English"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt0098663",
    "imdbConfidence": "high",
@@ -17524,8 +17708,6 @@
    ],
    "categories": [
     "Action",
-    "Celebrating Black Cinema",
-    "Halloween Hits",
     "Hollywood Arrivals",
     "Thriller"
    ],
@@ -17695,11 +17877,40 @@
     "Thai"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt1365519",
    "imdbConfidence": "high",
    "tmdbId": 338970,
+   "versions": 1
+  },
+  {
+   "sourceId": "f480c67d-8924-4cc2-897f-5db834aae993",
+   "title": "Too Close for Christmas",
+   "year": 2020,
+   "runtime": 88,
+   "directors": [
+    "Ernie Barbarash"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "rating": "G",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish"
+   ],
+   "categories": [
+    "Festive Season",
+    "Romance"
+   ],
+   "imdbId": "tt13273702",
+   "imdbConfidence": "high",
+   "tmdbId": null,
    "versions": 1
   },
   {
@@ -17749,7 +17960,6 @@
     "English"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt11426232",
@@ -17784,7 +17994,6 @@
     "Japanese"
    ],
    "categories": [
-    "BA Highlights",
     "Kids"
    ],
    "imdbId": "tt0114709",
@@ -17817,7 +18026,6 @@
     "Japanese"
    ],
    "categories": [
-    "BA Highlights",
     "Kids"
    ],
    "imdbId": "tt0120363",
@@ -17852,7 +18060,6 @@
     "Japanese"
    ],
    "categories": [
-    "BA Highlights",
     "Kids"
    ],
    "imdbId": "tt0435761",
@@ -17885,7 +18092,6 @@
     "Japanese"
    ],
    "categories": [
-    "BA Highlights",
     "Kids"
    ],
    "imdbId": "tt1979376",
@@ -17921,12 +18127,40 @@
    "categories": [
     "BA Highlights",
     "Hollywood Arrivals",
-    "Kids",
-    "Top 10 Movies"
+    "Kids"
    ],
    "imdbId": "tt29355505",
    "imdbConfidence": "high",
    "tmdbId": 1084244,
+   "versions": 1
+  },
+  {
+   "sourceId": "f6e5972f-893f-476f-b53b-e9183b55184c",
+   "title": "Trading Places",
+   "year": 1983,
+   "runtime": 116,
+   "directors": [
+    "John Landis"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt0086465",
+   "imdbConfidence": "high",
+   "tmdbId": 1621,
    "versions": 1
   },
   {
@@ -18015,101 +18249,6 @@
    "versions": 1
   },
   {
-   "sourceId": "a69525e9-ee87-491c-b38c-727122fa9e7d",
-   "title": "Trolls",
-   "year": 2016,
-   "runtime": 92,
-   "directors": [
-    "Mike Mitchell",
-    "Walt Dohrn"
-   ],
-   "genres": [
-    "Family",
-    "Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Japanese",
-    "Korean"
-   ],
-   "categories": [
-    "Kids"
-   ],
-   "imdbId": "tt1679335",
-   "imdbConfidence": "high",
-   "tmdbId": 136799,
-   "versions": 1
-  },
-  {
-   "sourceId": "db71ab2b-ec99-4d70-9b7d-c08b898bb0b0",
-   "title": "Trolls Band Together",
-   "year": 2023,
-   "runtime": 91,
-   "directors": [
-    "Walt Dohrn",
-    "Tim Heitz"
-   ],
-   "genres": [
-    "Animation",
-    "Adventure"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Japanese",
-    "Korean"
-   ],
-   "categories": [
-    "Kids"
-   ],
-   "imdbId": "tt14362112",
-   "imdbConfidence": "high",
-   "tmdbId": 901362,
-   "versions": 1
-  },
-  {
-   "sourceId": "8e83c477-1c42-4d2f-bab1-ba1bf3d2fb2a",
-   "title": "Trolls World Tour",
-   "year": 2020,
-   "runtime": 91,
-   "directors": [
-    "Walt Dohrn"
-   ],
-   "genres": [
-    "Family"
-   ],
-   "rating": "G",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Latin American Spanish",
-    "Brazilian Portuguese",
-    "Korean"
-   ],
-   "categories": [
-    "Kids"
-   ],
-   "imdbId": "tt6587640",
-   "imdbConfidence": "high",
-   "tmdbId": 446893,
-   "versions": 1
-  },
-  {
    "sourceId": "b0e87f89-a80d-4818-9d33-3f655c65df83",
    "title": "Troy",
    "year": 2004,
@@ -18137,33 +18276,6 @@
    "imdbId": "tt0332452",
    "imdbConfidence": "high",
    "tmdbId": 652,
-   "versions": 1
-  },
-  {
-   "sourceId": "4748109d-3218-49c1-b002-21edc7f6d3f2",
-   "title": "Trust",
-   "year": 2024,
-   "runtime": 90,
-   "directors": [
-    "Carlson Young"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "rating": "R",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Latin American Spanish",
-    "Spanish"
-   ],
-   "categories": [
-    "Action"
-   ],
-   "imdbId": "tt31314745",
-   "imdbConfidence": "medium",
-   "tmdbId": 1244953,
    "versions": 1
   },
   {
@@ -18226,31 +18338,6 @@
    "versions": 1
   },
   {
-   "sourceId": "9b929a43-aed7-473c-9a80-36ff2cdd7b90",
-   "title": "Un Cabo Suelto",
-   "year": 2025,
-   "runtime": 95,
-   "directors": [
-    "Daniel Hendler"
-   ],
-   "genres": [
-    "Thriller",
-    "Comedy"
-   ],
-   "rating": "NotRated",
-   "languages": [
-    "Latin American Spanish"
-   ],
-   "categories": [
-    "Comedy",
-    "World Cinema"
-   ],
-   "imdbId": "tt36980776",
-   "imdbConfidence": "high",
-   "tmdbId": 1339367,
-   "versions": 1
-  },
-  {
    "sourceId": "26511b39-110f-41a3-90dd-e999d64c1b96",
    "title": "Un Poeta",
    "year": 2025,
@@ -18272,6 +18359,39 @@
    "imdbId": "tt36544524",
    "imdbConfidence": "high",
    "tmdbId": 1465563,
+   "versions": 1
+  },
+  {
+   "sourceId": "8f0a757c-afdb-4938-8163-d9d05cb7cdbe",
+   "title": "Uncharted",
+   "year": 2022,
+   "runtime": 116,
+   "directors": [
+    "Ruben Fleischer"
+   ],
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "German",
+    "Italian",
+    "Spanish",
+    "Japanese"
+   ],
+   "categories": [
+    "Action",
+    "BA Highlights",
+    "Gaming Worlds"
+   ],
+   "imdbId": "tt1464335",
+   "imdbConfidence": "high",
+   "tmdbId": 335787,
    "versions": 1
   },
   {
@@ -18434,8 +18554,7 @@
     "Japanese"
    ],
    "categories": [
-    "BA Highlights",
-    "Halloween Hits",
+    "Gaming Worlds",
     "Thriller"
    ],
    "imdbId": "tt30955489",
@@ -18519,9 +18638,7 @@
     "Japanese"
    ],
    "categories": [
-    "Celebrating Black Cinema",
     "Critically Acclaimed",
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt6857112",
@@ -18558,6 +18675,36 @@
    "imdbId": "tt1524930",
    "imdbConfidence": "high",
    "tmdbId": 296099,
+   "versions": 1
+  },
+  {
+   "sourceId": "19449cec-4c73-45c4-bd57-58cfe4cf4dca",
+   "title": "Violent Night",
+   "year": 2022,
+   "runtime": 112,
+   "directors": [
+    "Tommy Wirkola"
+   ],
+   "genres": [
+    "Thriller"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Japanese"
+   ],
+   "categories": [
+    "Comedy",
+    "Festive Season"
+   ],
+   "imdbId": "tt12003946",
+   "imdbConfidence": "high",
+   "tmdbId": 899112,
    "versions": 1
   },
   {
@@ -18639,7 +18786,8 @@
     "Korean"
    ],
    "categories": [
-    "Action"
+    "Action",
+    "Gaming Worlds"
    ],
    "imdbId": "tt0803096",
    "imdbConfidence": "high",
@@ -18665,7 +18813,6 @@
    ],
    "categories": [
     "Best of British",
-    "Celebrating Black Cinema",
     "Drama",
     "Hollywood Arrivals"
    ],
@@ -18697,7 +18844,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "Halloween Hits",
     "Thriller"
    ],
    "imdbId": "tt12004038",
@@ -18786,7 +18932,7 @@
     "Thai"
    ],
    "categories": [
-    "Halloween Hits",
+    "Critically Acclaimed",
     "Thriller"
    ],
    "imdbId": "tt26581740",
@@ -18867,31 +19013,6 @@
    "versions": 1
   },
   {
-   "sourceId": "81f5403b-9661-4abd-8ec2-0f3b0158c537",
-   "title": "Wicked Little Letters",
-   "year": 2023,
-   "runtime": 100,
-   "directors": [
-    "Thea Sharrock"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "rating": "R",
-   "languages": [
-    "English"
-   ],
-   "categories": [
-    "Best of British",
-    "Comedy",
-    "Critically Acclaimed"
-   ],
-   "imdbId": "tt20234774",
-   "imdbConfidence": "high",
-   "tmdbId": 975773,
-   "versions": 1
-  },
-  {
    "sourceId": "47df0e9e-1285-4ce1-bd41-b2c0a81144e2",
    "title": "Wild",
    "year": 2014,
@@ -18968,12 +19089,74 @@
    ],
    "categories": [
     "Action",
-    "Asian Cinema",
-    "BA Highlights"
+    "Asian Cinema"
    ],
    "imdbId": "tt37370906",
    "imdbConfidence": "high",
    "tmdbId": null,
+   "versions": 1
+  },
+  {
+   "sourceId": "7252c530-629d-4398-acb0-14bf7ba08855",
+   "title": "Winter Spring Summer or Fall",
+   "year": 2024,
+   "runtime": 97,
+   "directors": [
+    "Tiffany Paulsen"
+   ],
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "rating": "R",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Brazilian Portuguese",
+    "Spanish",
+    "Latin American Spanish",
+    "Japanese"
+   ],
+   "categories": [
+    "BA Highlights",
+    "Romance"
+   ],
+   "imdbId": "tt24515124",
+   "imdbConfidence": "high",
+   "tmdbId": 1059073,
+   "versions": 1
+  },
+  {
+   "sourceId": "cdcc1392-b723-4785-9e78-3cf8448507a5",
+   "title": "Winter's Tale",
+   "year": 2014,
+   "runtime": 118,
+   "directors": [
+    "Akiva Goldsman"
+   ],
+   "genres": [
+    "Romance",
+    "Drama",
+    "Fantasy"
+   ],
+   "rating": "PG13",
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Latin American Spanish",
+    "Brazilian Portuguese",
+    "Korean"
+   ],
+   "categories": [
+    "Romance"
+   ],
+   "imdbId": "tt1837709",
+   "imdbConfidence": "high",
+   "tmdbId": 137321,
    "versions": 1
   },
   {
@@ -19004,35 +19187,6 @@
    "imdbId": "tt2543472",
    "imdbConfidence": "high",
    "tmdbId": 406997,
-   "versions": 1
-  },
-  {
-   "sourceId": "273e0aaa-d36c-4e1f-9557-6bb3c923bf1f",
-   "title": "Wonka",
-   "year": 2023,
-   "runtime": 116,
-   "directors": [
-    "Paul King"
-   ],
-   "genres": [
-    "Family"
-   ],
-   "rating": "PG",
-   "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Spanish",
-    "Latin American Spanish",
-    "Thai"
-   ],
-   "categories": [
-    "Drama"
-   ],
-   "imdbId": "tt6166392",
-   "imdbConfidence": "high",
-   "tmdbId": 787699,
    "versions": 1
   },
   {
@@ -19243,7 +19397,6 @@
     "Latin American Spanish"
    ],
    "categories": [
-    "BA Highlights",
     "Hollywood Arrivals",
     "Romance"
    ],
