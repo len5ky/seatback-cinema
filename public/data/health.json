@@ -99,9 +99,9 @@
       "reason": "fetched locally",
       "exitCode": 0,
       "films": 708,
-      "seconds": 10,
-      "checkedAt": "2026-11-05T11:33:03Z",
-      "lastSuccess": "2026-11-05T11:33:03Z",
+      "seconds": 15,
+      "checkedAt": "2026-11-15T03:00:18Z",
+      "lastSuccess": "2026-11-15T03:00:18Z",
       "error": null
     }
   }

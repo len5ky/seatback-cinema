@@ -2,7 +2,7 @@
  "airline": "american",
  "name": "American Airlines",
  "month": "2026-11",
- "fetchedAt": "2026-11-05T11:33:03.140Z",
+ "fetchedAt": "2026-11-15T03:00:15.652Z",
  "count": 708,
  "films": [
   {
@@ -815,7 +815,7 @@
     "Drama",
     "Romance"
    ],
-   "rating": "NR",
+   "rating": null,
    "languages": [
     "Arabic"
    ],
@@ -9895,7 +9895,7 @@
    "genres": [
     "Drama"
    ],
-   "rating": "NR",
+   "rating": null,
    "languages": [
     "Tagalog"
    ],
@@ -19876,7 +19876,7 @@
    "genres": [
     "Drama"
    ],
-   "rating": "NR",
+   "rating": null,
    "languages": [
     "Hindi"
    ],
