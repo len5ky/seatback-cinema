@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-15T12:51:03.651Z",
+ "generatedAt": "2026-12-01T03:02:06.482Z",
  "airlines": [
   {
    "id": "american",
@@ -16,6 +16,12 @@
      "count": 708,
      "fetchedAt": "2026-11-15T03:00:15.652Z",
      "path": "american/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 726,
+     "fetchedAt": "2026-12-01T03:00:13.650Z",
+     "path": "american/2026-12.json"
     }
    ]
   },

@@ -98,10 +98,10 @@
       "status": "ok",
       "reason": "fetched locally",
       "exitCode": 0,
-      "films": 708,
-      "seconds": 15,
-      "checkedAt": "2026-11-15T03:00:18Z",
-      "lastSuccess": "2026-11-15T03:00:18Z",
+      "films": 726,
+      "seconds": 124,
+      "checkedAt": "2026-12-01T03:02:06Z",
+      "lastSuccess": "2026-12-01T03:02:06Z",
       "error": null
     }
   }
