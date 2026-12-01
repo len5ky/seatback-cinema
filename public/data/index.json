@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T03:02:06.482Z",
+ "generatedAt": "2026-12-01T23:57:18.996Z",
  "airlines": [
   {
    "id": "american",
@@ -58,6 +58,12 @@
      "count": 663,
      "fetchedAt": "2026-11-15T12:50:10.282Z",
      "path": "ba/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 663,
+     "fetchedAt": "2026-12-01T23:56:22.949Z",
+     "path": "ba/2026-12.json"
     }
    ]
   },
@@ -76,6 +82,12 @@
      "count": 1565,
      "fetchedAt": "2026-11-15T12:50:44.387Z",
      "path": "cathay/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 1552,
+     "fetchedAt": "2026-12-01T23:56:58.289Z",
+     "path": "cathay/2026-12.json"
     }
    ]
   },
@@ -94,6 +106,12 @@
      "count": 1968,
      "fetchedAt": "2026-11-15T12:49:59.692Z",
      "path": "emirates/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 2014,
+     "fetchedAt": "2026-12-01T23:56:10.009Z",
+     "path": "emirates/2026-12.json"
     }
    ]
   },
@@ -112,6 +130,12 @@
      "count": 136,
      "fetchedAt": "2026-11-15T12:50:38.681Z",
      "path": "jal/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 141,
+     "fetchedAt": "2026-12-01T23:56:50.404Z",
+     "path": "jal/2026-12.json"
     }
    ]
   },
@@ -130,6 +154,12 @@
      "count": 476,
      "fetchedAt": "2026-11-15T12:50:01.731Z",
      "path": "klm/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 477,
+     "fetchedAt": "2026-12-01T23:56:12.725Z",
+     "path": "klm/2026-12.json"
     }
    ]
   },
@@ -148,6 +178,12 @@
      "count": 398,
      "fetchedAt": "2026-11-15T12:50:30.916Z",
      "path": "lufthansa/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 389,
+     "fetchedAt": "2026-12-01T23:56:43.090Z",
+     "path": "lufthansa/2026-12.json"
     }
    ]
   },
@@ -166,6 +202,12 @@
      "count": 257,
      "fetchedAt": "2026-11-15T12:50:46.004Z",
      "path": "qantas/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 250,
+     "fetchedAt": "2026-12-01T23:56:58.968Z",
+     "path": "qantas/2026-12.json"
     }
    ]
   },
@@ -184,6 +226,12 @@
      "count": 385,
      "fetchedAt": "2026-11-15T12:50:11.249Z",
      "path": "singapore/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 385,
+     "fetchedAt": "2026-12-01T23:56:23.665Z",
+     "path": "singapore/2026-12.json"
     }
    ]
   },
@@ -202,6 +250,12 @@
      "count": 530,
      "fetchedAt": "2026-11-15T12:50:00.746Z",
      "path": "united/2026-11.json"
+    },
+    {
+     "month": "2026-12",
+     "count": 567,
+     "fetchedAt": "2026-12-01T23:56:11.663Z",
+     "path": "united/2026-12.json"
     }
    ]
   }
