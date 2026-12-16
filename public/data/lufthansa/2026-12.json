@@ -2,7 +2,7 @@
  "airline": "lufthansa",
  "name": "Lufthansa",
  "month": "2026-12",
- "fetchedAt": "2026-12-01T23:56:43.090Z",
+ "fetchedAt": "2026-12-16T01:20:53.907Z",
  "count": 389,
  "films": [
   {
@@ -222,14 +222,14 @@
    ],
    "rating": "12",
    "languages": [
+    "English",
+    "French",
     "German",
     "Italian",
     "Japanese",
     "Portuguese",
-    "Spanish",
-    "French",
     "Russian",
-    "English"
+    "Spanish"
    ],
    "categories": [
     "Family Films",
@@ -750,8 +750,8 @@
    ],
    "rating": "0",
    "languages": [
-    "German",
-    "English"
+    "English",
+    "German"
    ],
    "categories": [
     "European Cinema",
@@ -1356,14 +1356,14 @@
    ],
    "rating": null,
    "languages": [
+    "English",
+    "French",
     "German",
     "Italian",
     "Japanese",
     "Portuguese",
-    "Spanish",
-    "French",
     "Russian",
-    "English"
+    "Spanish"
    ],
    "categories": [
     "Comedy",
@@ -10947,8 +10947,8 @@
    ],
    "rating": "12",
    "languages": [
-    "French",
-    "English"
+    "English",
+    "French"
    ],
    "categories": [
     "Drama"

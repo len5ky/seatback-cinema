@@ -2,7 +2,7 @@
  "airline": "cathay",
  "name": "Cathay Pacific",
  "month": "2026-12",
- "fetchedAt": "2026-12-01T23:56:58.289Z",
+ "fetchedAt": "2026-12-16T01:21:05.627Z",
  "count": 1552,
  "films": [
   {
@@ -2684,9 +2684,9 @@
     "Chinese Cinema",
     "Made in HK"
    ],
-   "imdbId": null,
-   "imdbConfidence": "low",
-   "tmdbId": null,
+   "imdbId": "tt0104553",
+   "imdbConfidence": "high",
+   "tmdbId": 60145,
    "versions": 1
   },
   {
@@ -6045,7 +6045,7 @@
    ],
    "imdbId": "tt35712847",
    "imdbConfidence": "high",
-   "tmdbId": null,
+   "tmdbId": 1537690,
    "versions": 1
   },
   {
@@ -6732,9 +6732,9 @@
     "Chinese Cinema",
     "Made in HK"
    ],
-   "imdbId": null,
-   "imdbConfidence": "low",
-   "tmdbId": null,
+   "imdbId": "tt0095396",
+   "imdbConfidence": "high",
+   "tmdbId": 47291,
    "versions": 1
   },
   {
@@ -10826,7 +10826,7 @@
     "Spanish"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "A24 Collection",
     "Accessible - CC",
     "Better in 4K",
@@ -13444,7 +13444,7 @@
     "Spanish"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "Français",
@@ -14140,7 +14140,7 @@
     "Brazilian Portuguese"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Français",
     "Latest Releases",
@@ -14192,7 +14192,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "Latest Releases"
@@ -16997,7 +16997,7 @@
     "Made in HK"
    ],
    "imdbId": "tt0109524",
-   "imdbConfidence": "medium",
+   "imdbConfidence": "high",
    "tmdbId": 318635,
    "versions": 1
   },
@@ -17537,8 +17537,8 @@
     "Concerts",
     "Just Added"
    ],
-   "imdbId": null,
-   "imdbConfidence": "none",
+   "imdbId": "tt53309684",
+   "imdbConfidence": "high",
    "tmdbId": null,
    "versions": 1
   },
@@ -20261,7 +20261,7 @@
     "Spanish"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - AD",
     "Accessible - CC",
     "Just Added",
@@ -20392,7 +20392,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "Latest Releases"
@@ -20534,7 +20534,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "Latest Releases"
@@ -21816,7 +21816,7 @@
     "Made in HK"
    ],
    "imdbId": "tt0088106",
-   "imdbConfidence": "medium",
+   "imdbConfidence": "high",
    "tmdbId": 185832,
    "versions": 1
   },
@@ -23121,7 +23121,7 @@
     "Italian"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "A24 Collection",
     "Accessible - AD",
     "Accessible - CC",
@@ -23632,7 +23632,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Critic's Choice",
     "Latest Releases"
    ],
@@ -24352,7 +24352,7 @@
     "Made in HK"
    ],
    "imdbId": "tt0237501",
-   "imdbConfidence": "medium",
+   "imdbConfidence": "high",
    "tmdbId": null,
    "versions": 1
   },
@@ -24372,7 +24372,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - AD",
     "Accessible - CC",
     "Just Added",
@@ -25221,7 +25221,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "Latest Releases"
@@ -27557,7 +27557,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "Latest Releases",
@@ -27887,7 +27887,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Just Added",
     "Latest Releases"
@@ -28579,7 +28579,7 @@
     "French"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - AD",
     "Accessible - CC",
     "Français",
@@ -28607,7 +28607,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "Latest Releases",
@@ -29254,7 +29254,7 @@
     "Norwegian"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Award-Winning",
     "European & More",
     "Just Added"
@@ -30239,7 +30239,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Just Added",
     "Latest Releases",
@@ -30541,7 +30541,7 @@
     "German"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Critic's Choice",
     "European & More"
    ],
@@ -31845,9 +31845,9 @@
     "Made in HK",
     "Romantic Comedy"
    ],
-   "imdbId": null,
-   "imdbConfidence": "none",
-   "tmdbId": null,
+   "imdbId": "tt0331350",
+   "imdbConfidence": "high",
+   "tmdbId": 355762,
    "versions": 1
   },
   {
@@ -33617,7 +33617,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Critic's Choice",
     "LGBTQ+",
@@ -34226,7 +34226,7 @@
     "Spanish"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "A24 Collection",
     "Accessible - CC",
     "Better in 4K",
@@ -37538,7 +37538,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "A24 Collection",
     "Accessible - CC",
     "Better in 4K",
@@ -39876,7 +39876,7 @@
     "English"
    ],
    "categories": [
-    "2026 Movies You May Have Missed",
+    "2026 Hidden Gem",
     "Accessible - CC",
     "Latest Releases"
    ],
