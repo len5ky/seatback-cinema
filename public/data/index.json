@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:21:27.209Z",
+ "generatedAt": "2027-01-01T13:43:01.617Z",
  "airlines": [
   {
    "id": "american",
@@ -64,6 +64,12 @@
      "count": 663,
      "fetchedAt": "2026-12-16T01:20:42.933Z",
      "path": "ba/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 667,
+     "fetchedAt": "2027-01-01T13:42:27.481Z",
+     "path": "ba/2027-01.json"
     }
    ]
   },
@@ -112,6 +118,12 @@
      "count": 2014,
      "fetchedAt": "2026-12-16T01:20:33.021Z",
      "path": "emirates/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 2005,
+     "fetchedAt": "2027-01-01T13:42:17.355Z",
+     "path": "emirates/2027-01.json"
     }
    ]
   },
@@ -136,6 +148,12 @@
      "count": 141,
      "fetchedAt": "2026-12-16T01:20:58.307Z",
      "path": "jal/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 141,
+     "fetchedAt": "2027-01-01T13:42:48.364Z",
+     "path": "jal/2027-01.json"
     }
    ]
   },
@@ -160,6 +178,12 @@
      "count": 477,
      "fetchedAt": "2026-12-16T01:20:36.271Z",
      "path": "klm/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 458,
+     "fetchedAt": "2027-01-01T13:42:19.948Z",
+     "path": "klm/2027-01.json"
     }
    ]
   },
@@ -184,6 +208,12 @@
      "count": 389,
      "fetchedAt": "2026-12-16T01:20:53.907Z",
      "path": "lufthansa/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 376,
+     "fetchedAt": "2027-01-01T13:42:42.492Z",
+     "path": "lufthansa/2027-01.json"
     }
    ]
   },
@@ -208,6 +238,12 @@
      "count": 250,
      "fetchedAt": "2026-12-16T01:21:06.821Z",
      "path": "qantas/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 225,
+     "fetchedAt": "2027-01-01T13:42:49.623Z",
+     "path": "qantas/2027-01.json"
     }
    ]
   },
@@ -232,6 +268,12 @@
      "count": 385,
      "fetchedAt": "2026-12-16T01:20:43.978Z",
      "path": "singapore/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 385,
+     "fetchedAt": "2027-01-01T13:42:29.384Z",
+     "path": "singapore/2027-01.json"
     }
    ]
   },
@@ -256,6 +298,12 @@
      "count": 567,
      "fetchedAt": "2026-12-16T01:20:34.798Z",
      "path": "united/2026-12.json"
+    },
+    {
+     "month": "2027-01",
+     "count": 565,
+     "fetchedAt": "2027-01-01T13:42:18.895Z",
+     "path": "united/2027-01.json"
     }
    ]
   }
